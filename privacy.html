@@ -216,21 +216,26 @@ strong {
 }
 .footer-home:hover { color: var(--gold); }
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZG1FKLKNM"></script>
+<!-- Analytics load only after the visitor accepts cookies on another page of the site -->
 <script>
+(function () {
+  var consent = null;
+  try { consent = window.localStorage.getItem('azaad_cookie_consent'); } catch (e) {}
+  if (consent !== 'accepted') return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5ZG1FKLKNM';
+  document.head.appendChild(s);
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-5ZG1FKLKNM');
-</script>
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "w3h7vq743q");
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', 'G-5ZG1FKLKNM');
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', 'w3h7vq743q');
+})();
 </script>
 </head>
 <body>
@@ -244,108 +249,93 @@ strong {
 
   <div class="page-tag">Legal</div>
   <h1>Privacy <em>Policy</em></h1>
-  <div class="effective">Effective Date: March 2026 · Applies to azaadsaffron.com</div>
+  <div class="effective">Effective Date: December 2026 · Applies to azaadsaffron.com</div>
 
   <div class="policy-intro">
     Azaad Saffron is built on one principle: you deserve to know exactly what you are getting. That applies to what is in your tin and to how we handle your information. This policy tells you both, plainly.
   </div>
 
   <h2>Who We Are</h2>
-  <p>Azaad Saffron operates azaadsaffron.com, a brand website for premium certified saffron based in California. References to "we," "us," or "Azaad" in this policy refer to Azaad Saffron and its owner.</p>
+  <p>Azaad Saffron operates azaadsaffron.com, a saffron brand based in California. References to "we," "us," or "Azaad" in this policy refer to Azaad Saffron and its owner. You can reach us at <a href="mailto:sales@azaadsaffron.com" style="color:var(--crimson);text-decoration:none">sales@azaadsaffron.com</a>.</p>
+  <p>Our online store at shop.azaadsaffron.com, if you use it, is operated on Shopify and has its own privacy policy, linked from that store.</p>
 
   <h2>Information We Collect</h2>
-  <p>We collect only the minimum information necessary to operate this website and communicate with you. This currently includes:</p>
   <ul>
-    <li><strong>Email address</strong>: if you subscribe to our newsletter via the form on our website. This is entirely voluntary. We use <strong>Mailchimp (Intuit Inc.)</strong> to manage our subscriber list. When you subscribe, your email address is transmitted to and stored on Mailchimp's servers in accordance with their Privacy Policy (mailchimp.com/legal/privacy). Mailchimp's privacy policy applies to how they store and process this data.</li>
-    <li><strong>Order information</strong>: if you place an order, payment is processed by <strong>Stripe, Inc.</strong> We never see or store your full card number. We receive your name, email address, shipping address, and order details so we can fulfil and ship your order. Stripe's privacy policy applies to how they process payment data (stripe.com/privacy).</li>
-    <li><strong>Contact information</strong> you voluntarily provide, such as your name and email address if you contact us directly by email or via Instagram.</li>
-    <li><strong>Usage data</strong>: standard information collected automatically when you visit our website, including your IP address, browser type, pages visited, and time spent on the site. This is collected through our web hosting logs and through <strong>Google Analytics</strong> and <strong>Microsoft Clarity</strong>, which help us understand how the site is used. You can decline analytics cookies using the banner shown on your first visit.</li>
-    <li><strong>Communications</strong>: if you send us a message by email or via Instagram, we retain that correspondence to respond to your enquiry.</li>
+    <li><strong>Order information.</strong> Payments on this website are processed by <strong>Stripe, Inc.</strong> We never see or store your full card number. We receive your name, email address, shipping address and order details so we can ship your order. Stripe's privacy policy applies to how it processes payment data (stripe.com/privacy).</li>
+    <li><strong>Email address.</strong> If you subscribe to our email list, your address is stored with <strong>Mailchimp (Intuit Inc.)</strong>, which sends our emails. Subscribing is voluntary.</li>
+    <li><strong>Messages.</strong> If you contact us by email or on Instagram, we keep that correspondence so we can respond.</li>
+    <li><strong>Usage and device data.</strong> When you visit, our hosting and security providers record standard log data such as your IP address and browser type. If you accept cookies, we also collect information about how you use the site, such as pages visited, time on site, approximate location and device type, through the tools listed under Cookies and Tracking.</li>
   </ul>
-  <p>We do not store payment card details. Card payments are handled entirely by Stripe. We retain order records, including shipping addresses, for as long as required for fulfilment, customer service, and tax and accounting obligations.</p>
 
   <h2>How We Use Your Information</h2>
-  <p>We use the information we collect exclusively to:</p>
   <ul>
-    <li>Respond to enquiries and messages you send us directly.
-            </li>
-            <li>
-              Notify you of new batch releases, recipes, or brand updates if you have opted in to receive communications.</li>
-    <li>Fulfil and ship your order, and contact you about it if needed.</li>
-    <li>Understand how visitors use our website so we can improve it.</li>
-    <li>Comply with applicable legal obligations.</li>
+    <li>To ship your order and contact you about it.</li>
+    <li>To respond to messages you send us.</li>
+    <li>To send batch announcements, recipes and offers if you have subscribed.</li>
+    <li>To understand how visitors use the site so we can improve it.</li>
+    <li>If you accept cookies, to measure whether our ads lead to visits and purchases, and to show our ads to people who have visited our site.</li>
+    <li>To keep records required for tax and accounting, and to comply with the law.</li>
   </ul>
-  <p>We do not use your information for automated decision-making or profiling. We do not send unsolicited marketing communications.</p>
-
-  <h2>Do Not Sell or Share My Personal Information</h2>
-  <p><strong>We do not sell your personal information.</strong> We do not sell, rent, or trade your email address or any other personal information to third parties for their marketing purposes.</p>
-  <p>We share subscriber email addresses with Mailchimp solely to deliver the communications you opted into. This is a service provider relationship. Mailchimp processes data on our behalf and is contractually prohibited from using your data for their own marketing purposes.</p>
-  <p>To opt out of our email list at any time, click the "Unsubscribe" link at the bottom of any email we send you, or contact us via <a href="https://www.instagram.com/azaadsaffron" target="_blank">@azaadsaffron</a> on Instagram and we will remove you within 48 hours.</p>
-  <p>California residents may also exercise their rights under CCPA as described in the section below.</p>
-  <p>We do not sell, rent, trade, or otherwise share your personal information with third parties for their marketing purposes. Full stop.</p>
-  <p>We may share information only in the following limited circumstances:</p>
-  <ul>
-    <li><strong>Service providers</strong>: companies that help us operate our website, such as our web hosting provider (GitHub) and domain registrar (GoDaddy). These providers access information only as necessary to provide their services and are bound by their own privacy policies.</li>
-    <li><strong>Legal requirements</strong>: if required by law, court order, or government authority, we may disclose information as legally required.</li>
-  </ul>
+  <p>We do not use your information for automated decisions that have legal or similarly significant effects on you.</p>
 
   <h2>Cookies and Tracking</h2>
-  <p>Our website does not currently use advertising cookies, tracking pixels, or third-party analytics services such as Google Analytics. Standard web server logs may capture basic visit information as described above. We do not use cookies to track your activity across other websites.</p>
+  <p>On your first visit, a banner asks whether you accept cookies. If you decline, the analytics and advertising tools below do not load, and your choice is remembered on that browser. If you accept, the following tools may set cookies or similar technologies:</p>
+  <ul>
+    <li><strong>Google Analytics</strong> (Google LLC): measures how the site is used.</li>
+    <li><strong>Microsoft Clarity</strong> (Microsoft Corporation): records how visitors move through pages, such as clicks and scrolling, so we can find problems. It does not capture what you type into payment forms, which are hosted by Stripe.</li>
+    <li><strong>Google Ads</strong> (Google LLC): tells us when someone who clicked one of our Google ads views a page, starts checkout or completes a purchase, and may be used to show our ads to past visitors.</li>
+    <li><strong>Meta Pixel</strong> (Meta Platforms, Inc.): does the same for our ads on Facebook and Instagram.</li>
+  </ul>
+  <p>When you complete a purchase and have accepted cookies, we send Google and Meta the order value and the size you bought, along with a transaction reference, so we can measure our ads. We do not send them your name, email address or shipping address.</p>
+  <p>To change your choice, clear this site's data in your browser settings and the banner will appear again. You can also manage ad settings at adssettings.google.com and in your Facebook or Instagram account settings.</p>
+
+  <h2>Who We Share Information With</h2>
+  <p><strong>We do not sell your personal information for money.</strong> We share information only with:</p>
+  <ul>
+    <li><strong>Service providers</strong> that help us run the business: Stripe (payments), Mailchimp (email), GitHub (website hosting), Cloudflare (website security and delivery), GoDaddy (domain registration) and shipping carriers such as USPS (to deliver your order).</li>
+    <li><strong>Advertising and analytics partners</strong> (Google, Microsoft and Meta), only if you accept cookies, as described above.</li>
+    <li><strong>Authorities</strong>, if required by law, court order or a government request.</li>
+  </ul>
+
+  <h2>Do Not Sell or Share My Personal Information</h2>
+  <p>Under California law, letting advertising partners such as Google and Meta collect browsing data through cookies for targeted advertising can count as "sharing" personal information, even when no money changes hands. This only happens if you accept cookies.</p>
+  <p>To opt out, decline cookies on the banner. If you already accepted, clear this site's data in your browser and choose Decline when the banner appears again. You can also email <a href="mailto:sales@azaadsaffron.com" style="color:var(--crimson);text-decoration:none">sales@azaadsaffron.com</a> with the subject "Do not sell or share" and we will help.</p>
 
   <div class="gold-rule"></div>
 
   <div class="ccpa-box">
-    <h3>California Residents: Your Rights Under CCPA</h3>
-    <p>If you are a California resident, the California Consumer Privacy Act (CCPA) provides you with specific rights regarding your personal information. These rights include:</p>
+    <h3>California Residents: Your Privacy Rights</h3>
+    <p>If you are a California resident, you have the right to:</p>
     <ul>
-      <li><strong>The right to know</strong>: you may request disclosure of the categories and specific pieces of personal information we have collected about you, the sources of that information, the purposes for which we use it, and any third parties with whom we share it.</li>
-      <li><strong>The right to delete</strong>: you may request that we delete personal information we have collected from you, subject to certain exceptions permitted by law.</li>
-      <li><strong>The right to opt out of sale</strong>: we do not sell personal information. There is nothing to opt out of.</li>
-      <li><strong>The right to non-discrimination</strong>: we will not discriminate against you for exercising any of your CCPA rights. Exercising these rights will have no effect on the service or experience we provide you.</li>
-      <li><strong>The right to correct</strong>: you may request that we correct inaccurate personal information we hold about you.</li>
+      <li><strong>Know</strong> what personal information we have collected about you, where it came from, why we use it and who we share it with.</li>
+      <li><strong>Delete</strong> personal information we have collected from you, subject to exceptions allowed by law, such as records we must keep for taxes.</li>
+      <li><strong>Correct</strong> inaccurate personal information.</li>
+      <li><strong>Opt out of sale or sharing</strong>, as described above.</li>
+      <li><strong>Not be discriminated against</strong> for using any of these rights.</li>
     </ul>
-    <p>To exercise any of these rights, contact us via Instagram at @azaadsaffron. We will respond to verified requests within 45 days as required by California law. We may need to verify your identity before processing your request.</p>
-    <p>California residents may also contact the California Attorney General's office at oag.ca.gov/privacy if you have concerns about our privacy practices.</p>
+    <p>To make a request, email <a href="mailto:sales@azaadsaffron.com" style="color:var(--crimson);text-decoration:none">sales@azaadsaffron.com</a> or message us on Instagram at @azaadsaffron. We may need to confirm your identity before acting on a request, and we will respond within 45 days. You may also contact the California Attorney General at oag.ca.gov/privacy.</p>
   </div>
 
+  <h2>Email Communications</h2>
+  <p>If you subscribe, we use your email address to send batch announcements, recipes and offers. You can unsubscribe at any time using the link at the bottom of any email, or by emailing sales@azaadsaffron.com. We do not give your email address to other companies for their own marketing.</p>
+
   <h2>Data Retention</h2>
-  <p>We retain personal information only for as long as necessary to fulfil the purpose for which it was collected, or as required by law. If you contact us and subsequently request deletion of your information, we will remove it from our records within 30 days.</p>
+  <p>We keep order records, including shipping addresses, for at least four years, as California tax law requires. We keep email subscriber data until you unsubscribe. Analytics and advertising data is kept according to the settings of each provider. If you ask us to delete information we are not required to keep, we will do so within 30 days.</p>
 
   <h2>Children's Privacy</h2>
-  <p>Our website is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe we have inadvertently collected information from a child, please contact us immediately via @azaadsaffron on Instagram and we will delete it promptly.</p>
+  <p>This website is not directed at children under 13, and we do not knowingly collect their personal information. If you believe we have, contact us and we will delete it promptly.</p>
 
   <h2>Security</h2>
-  <p>We take reasonable measures to protect the information we hold. Our website is served over HTTPS. We do not store sensitive personal information beyond what is necessary for communications. However, no method of transmission over the internet is completely secure, and we cannot guarantee absolute security.</p>
+  <p>We take reasonable measures to protect the information we hold. This site is served over HTTPS, and card payments are handled entirely by Stripe. No method of transmission over the internet is completely secure, so we cannot guarantee absolute security.</p>
 
   <h2>Links to Other Sites</h2>
-  <p>Our website contains a link to our Instagram account (@azaadsaffron). Instagram's privacy practices are governed by Meta's Privacy Policy, which is separate from this document. We encourage you to review it.</p>
+  <p>This site links to our Instagram account and to pages hosted by Stripe and Shopify. Those services are governed by their own privacy policies.</p>
 
   <h2>Changes to This Policy</h2>
-  <p>We may update this Privacy Policy as our business grows and our data practices evolve. When we make material changes, we will update the effective date at the top of this page. We encourage you to review this policy periodically. Continued use of our website following any changes constitutes your acceptance of the revised policy.</p>
+  <p>We may update this policy as our business and data practices change. When we make material changes, we will update the effective date at the top of this page.</p>
 
-  <h2>Contact</h2>
-  <p>For any privacy-related questions, requests to exercise your California rights, or concerns about how we handle your information, please contact us via Instagram at <a href="https://www.instagram.com/azaadsaffron" target="_blank" style="color:var(--crimson);text-decoration:none">@azaadsaffron</a>. We will respond promptly.</p>
-
-  
-  <h2>California Privacy Rights (CCPA)</h2>
-  <p>California residents have the right to know what personal information we collect, request deletion of their personal information, and opt out of the sale of personal information. Azaad Saffron does not sell personal information to third parties. To exercise your rights, contact us at sales@azaadsaffron.com. We will respond within 45 days.</p>
-
-  <h2>Cookies and Tracking</h2>
-  <p>This website uses cookies and similar tracking technologies. Google Analytics places cookies to collect anonymised data about how visitors use the site, including pages visited, time on site, and general geographic location. Microsoft Clarity records anonymised session behaviour to help us improve the user experience. No personally identifiable information is collected through these tools. You may disable cookies in your browser settings, though this may affect site functionality. By continuing to use this site, you consent to the use of these cookies.</p>
-
-  <h2>Third-Party Services</h2>
-  <p>We use the following third-party services that may collect data as described in their own privacy policies: Google Analytics (analytics.google.com/policies/privacy), Microsoft Clarity (privacy.microsoft.com/privacystatement), Mailchimp for email communications (mailchimp.com/legal/privacy), and Instagram for social interaction (help.instagram.com/519522125107875). We do not control these third parties and encourage you to review their policies.</p>
-
-  <h2>Email Communications</h2>
-  <p>If you subscribe to our email list, we collect your email address and use it to send batch announcements, recipes, and product updates. We use Mailchimp to manage this list. You may unsubscribe at any time by clicking the unsubscribe link in any email or contacting us at sales@azaadsaffron.com. We do not share your email address with third parties for marketing purposes.</p>
-
-  <h2>Data Retention</h2>
-  <p>We retain order-related information for as long as required by California tax law (minimum four years). Email subscriber data is retained until you unsubscribe. Analytics data is retained per the default settings of Google Analytics and Microsoft Clarity.</p>
-
-  <h2>Changes to This Policy</h2>
-  <p>We may update this privacy policy periodically. Material changes will be noted by updating the effective date above. Continued use of this website after changes constitutes acceptance of the updated policy.</p>
   <div class="contact-block">
-    <p>Questions about this policy? Contact us at <a href="/cdn-cgi/l/email-protection#cbb8aaa7aeb88baab1aaaaafb8aaadadb9a4a5e5a8a4a6"><span class="__cf_email__" data-cfemail="1e6d7f727b6d5e7f647f7f7a6d7f78786c7170307d7173">[email&#160;protected]</span></a> or on Instagram at <a href="https://www.instagram.com/azaadsaffron" target="_blank">@azaadsaffron</a>.</p>
+    <p>Questions about this policy? Email <a href="mailto:sales@azaadsaffron.com">sales@azaadsaffron.com</a> or message us on Instagram at <a href="https://www.instagram.com/azaadsaffron" target="_blank" rel="noopener">@azaadsaffron</a>.</p>
   </div>
 
 </div>
