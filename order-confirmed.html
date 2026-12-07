@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order confirmed | Azaad Saffron</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="azaad_avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --crimson: #7A1515; --crimson-deep: #4A0A0A; --gold: #C8860A; --gold-lt: #E8A820; --gold-pale: #F5D98A; --cream: #FAF6EE; --cream-dk: #EDE4D0; --parchment: #D4C4A0; --earth-mid: #5C3A1E; --earth-lt: #8B6040; --ink: #1A0E08; }
+body { background: var(--cream); color: var(--ink); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 18px; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+header { padding: 1.1rem 2.5rem; border-bottom: 1px solid rgba(200,134,10,0.18); text-align: center; }
+.brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 600; letter-spacing: 6px; color: var(--crimson); text-decoration: none; }
+main { flex: 1; max-width: 640px; margin: 0 auto; padding: 4.5rem 2rem 5rem; text-align: center; }
+.check { width: 56px; height: 56px; border-radius: 50%; border: 1.5px solid var(--gold); display: grid; place-items: center; margin: 0 auto 1.75rem; }
+.check svg { width: 24px; height: 24px; stroke: var(--crimson); }
+.eyebrow { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+h1 { font-weight: 300; font-size: clamp(32px, 5vw, 46px); line-height: 1.12; margin-bottom: 1rem; }
+h1 em { color: var(--crimson); font-style: italic; }
+.sub { font-size: 19px; color: var(--earth-mid); font-weight: 300; margin-bottom: 2.75rem; }
+.next { text-align: left; background: #fff; border: 1px solid rgba(200,134,10,0.25); }
+.next-title { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--earth-lt); padding: 1.1rem 1.5rem; border-bottom: 1px solid rgba(200,134,10,0.18); }
+.next ol { list-style: none; counter-reset: n; }
+.next li { display: grid; grid-template-columns: 2.25rem 1fr; padding: 1.1rem 1.5rem; border-bottom: 1px solid rgba(200,134,10,0.12); }
+.next li:last-child { border-bottom: 0; }
+.next li::before { counter-increment: n; content: counter(n); font-family: 'Cinzel', serif; font-size: 18px; color: var(--gold); }
+.next b { display: block; font-family: 'Cinzel', serif; font-size: 12.5px; font-weight: 600; letter-spacing: 1px; margin-bottom: 0.15rem; }
+.next span { font-size: 16.5px; color: var(--earth-mid); }
+.next a { color: var(--crimson); }
+.guide { margin-top: 2rem; background: var(--cream-dk); padding: 1.75rem 1.5rem; }
+.guide p { font-size: 17px; color: var(--earth-mid); margin-bottom: 1.1rem; }
+.btn { display: inline-block; background: var(--crimson); color: var(--cream); text-decoration: none; font-family: 'Cinzel', serif; font-size: 10.5px; letter-spacing: 3px; text-transform: uppercase; padding: 1rem 2rem; transition: background 0.2s; }
+.btn:hover { background: var(--crimson-deep); }
+.help { margin-top: 2.5rem; font-size: 16px; color: var(--earth-lt); }
+.help a { color: var(--crimson); }
+footer { background: var(--ink); padding: 1.5rem 2rem; text-align: center; }
+footer a { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(200,134,10,0.75); text-decoration: none; margin: 0 0.75rem; }
+.cookie-banner { display: none; position: fixed; left: 1.5rem; right: 1.5rem; bottom: 1.5rem; z-index: 300; max-width: 720px; margin: 0 auto; padding: 1.25rem 1.5rem; background: var(--ink); color: var(--cream); border: 1px solid rgba(200,134,10,0.35); box-shadow: 0 8px 32px rgba(0,0,0,0.35); align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.cookie-banner.show { display: flex; }
+.cookie-text { flex: 1 1 280px; font-size: 14px; line-height: 1.55; color: rgba(250,246,238,0.85); font-weight: 300; }
+.cookie-text a { color: var(--gold-lt); }
+.cookie-actions { display: flex; gap: 0.75rem; }
+.cookie-accept, .cookie-decline { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; padding: 10px 18px; border: 1px solid transparent; cursor: pointer; }
+.cookie-accept { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+.cookie-decline { background: transparent; color: rgba(250,246,238,0.7); border-color: rgba(200,134,10,0.4); }
+@media (max-width: 600px) {
+  main { padding: 3rem 1.25rem 4rem; }
+  .next li { padding: 1rem 1.1rem; }
+  .cookie-banner { left: 0.75rem; right: 0.75rem; bottom: 0.75rem; }
+  .cookie-actions { width: 100%; }
+  .cookie-accept, .cookie-decline { flex: 1; padding: 12px; }
+}
+</style>
+</head>
+<body>
+
+<header><a href="index.html" class="brand">AZAAD</a></header>
+
+<main>
+  <div class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+  <div class="eyebrow">Order confirmed</div>
+  <h1>Thank you.<br><em>Your order is in.</em></h1>
+  <p class="sub" id="sub">Your payment went through. Here is what happens next.</p>
+
+  <div class="next">
+    <div class="next-title">What happens next</div>
+    <ol>
+      <li><div><b>We pack your order</b><span>Orders ship from Irvine, California within 1 to 2 business days.</span></div></li>
+      <li><div><b>You get tracking</b><span>We email your USPS tracking number when it ships. Most orders arrive within 5 to 7 business days.</span></div></li>
+      <li><div><b>Check your lot</b><span>Enter the lot code from your tin's label at <a href="verify.html">azaadsaffron.com/verify.html</a> to see the readings for your batch.</span></div></li>
+    </ol>
+  </div>
+
+  <div class="guide">
+    <p>While you wait, here is our short guide to telling real saffron from fake, and getting the most out of every thread.</p>
+    <a class="btn" href="guide/how-to-tell-if-your-saffron-is-real.pdf" download>Download the guide</a>
+  </div>
+
+  <p class="help">Questions about your order? Email <a href="mailto:sales@azaadsaffron.com">sales@azaadsaffron.com</a>. It comes straight to me.</p>
+</main>
+
+<footer>
+  <a href="index.html">Home</a>
+  <a href="shipping.html">Shipping</a>
+  <a href="returns.html">Returns</a>
+  <a href="privacy.html">Privacy</a>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+  <p class="cookie-text">We use cookies for analytics and advertising measurement (Google Analytics, Microsoft Clarity, Google Ads, Meta). By clicking Accept, you consent to our use of cookies as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" onclick="cookieDecline()">Decline</button>
+    <button class="cookie-accept" onclick="cookieAccept()">Accept</button>
+  </div>
+</div>
+
+<script>
+/* Stripe sends buyers here after payment. Set each Payment Link's redirect to:
+     https://azaadsaffron.com/order-confirmed.html?size=1g&session_id={CHECKOUT_SESSION_ID}
+     https://azaadsaffron.com/order-confirmed.html?size=4g&session_id={CHECKOUT_SESSION_ID}
+     https://azaadsaffron.com/order-confirmed.html?size=1oz&session_id={CHECKOUT_SESSION_ID}
+   Stripe fills in {CHECKOUT_SESSION_ID}. It is used as the transaction ID so a
+   refreshed page is not counted as a second sale. */
+
+/* localStorage throws in some private-browsing modes; never let that stop the page. */
+var store = {
+  get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+  set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+};
+
+/* Read the URL defensively. Only known sizes are accepted, and the purchase is
+   recorded only with a real Stripe live checkout session ID (cs_live_...).
+   This stops anyone faking a $525 sale by typing the URL by hand. */
+function param(name) {
+  var m = location.search.match(new RegExp('[?&]' + name + '=([^&#]*)'));
+  if (!m) return '';
+  try { return decodeURIComponent(m[1]); } catch (e) { return ''; }
+}
+var ORDER = (function () {
+  var size = param('size').toLowerCase();
+  var txn = param('session_id');
+  if (!/^cs_live_[A-Za-z0-9]{10,200}$/.test(txn)) txn = '';
+  var table = {
+    '1g':  { value: 36,  name: '1g tin',  id: 'AZ-1G' },
+    '4g':  { value: 84,  name: '4g tin',  id: 'AZ-4G' },
+    '1oz': { value: 525, name: '1oz tin', id: 'AZ-1OZ' }
+  };
+  var item = table[size] || null;
+  return (item && txn) ? { size: size, value: item.value, name: item.name, sku: item.id, txn: txn } : null;
+})();
+
+function recordPurchase() {
+  if (!ORDER) return;                       /* not a verified checkout redirect: record nothing */
+  var key = 'azaad_purchase_' + ORDER.txn;
+  if (store.get(key)) return;               /* already counted, e.g. a page refresh */
+
+  if (window.gtag) {
+    gtag('event', 'purchase', {
+      transaction_id: ORDER.txn,
+      currency: 'USD',
+      value: ORDER.value,
+      items: [{ item_id: ORDER.sku, item_name: ORDER.name, price: ORDER.value, quantity: 1 }]
+    });
+    /* GOOGLE ADS: replace AW-XXXXXXXXXX/YYYYYYYYYY with your conversion ID and label, then remove the two slashes. */
+    // gtag('event', 'conversion', { send_to: 'AW-XXXXXXXXXX/YYYYYYYYYY', value: ORDER.value, currency: 'USD', transaction_id: ORDER.txn });
+  }
+  if (window.fbq) fbq('track', 'Purchase', { value: ORDER.value, currency: 'USD', content_ids: [ORDER.sku], content_type: 'product' }, { eventID: ORDER.txn });
+
+  store.set(key, '1');
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  var consent = store.get('azaad_cookie_consent');
+  if (consent === 'accepted') { loadAnalytics(); }
+  else if (consent === null) { document.getElementById('cookie-banner').classList.add('show'); }
+});
+function cookieAccept() { store.set('azaad_cookie_consent', 'accepted'); document.getElementById('cookie-banner').classList.remove('show'); loadAnalytics(); }
+function cookieDecline() { store.set('azaad_cookie_consent', 'declined'); document.getElementById('cookie-banner').classList.remove('show'); }
+
+function loadAnalytics() {
+  var s = document.createElement('script'); s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5ZG1FKLKNM';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-5ZG1FKLKNM');
+  /* GOOGLE ADS: replace AW-XXXXXXXXXX with your conversion ID, then remove the two slashes. */
+  // gtag('config', 'AW-XXXXXXXXXX');
+
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', 'w3h7vq743q');
+
+  // META PIXEL: replace YOUR_PIXEL_ID, then delete the comment markers on the lines just above and below this block.
+  /*
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_PIXEL_ID'); fbq('track', 'PageView');
+  */
+
+  recordPurchase();
+}
+</script>
+</body>
+</html>
