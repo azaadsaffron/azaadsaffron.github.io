@@ -94,6 +94,25 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 .footer-links-sm a { font-size: 12px; font-style: italic; color: rgba(237,228,208,0.45); text-decoration: none; transition: color 0.2s; }
 .footer-links-sm a:hover { color: var(--cream); }
 .footer-copy-sm { font-size: 11px; font-style: italic; color: rgba(237,228,208,0.25); }
+.data-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 0.75rem; font-size: 16px; }
+.data-table th { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--crimson); text-align: left; padding: 0.75rem 0.6rem; border-bottom: 2px solid rgba(200,134,10,0.35); font-weight: 500; }
+.data-table td { padding: 0.75rem 0.6rem; border-bottom: 1px solid rgba(200,134,10,0.15); color: var(--earth-mid); line-height: 1.5; vertical-align: top; }
+.data-table td:first-child { color: var(--ink); }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-note { font-size: 13px !important; color: var(--earth-lt) !important; font-style: italic; line-height: 1.6 !important; }
+.buy-box { margin: 2.5rem 0; padding: 2rem; background: var(--cream-dk); border: 1px solid rgba(200,134,10,0.35); border-left: 4px solid var(--crimson); }
+.buy-box-eyebrow { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; margin-bottom: 0.6rem; }
+.buy-box-title { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--ink); line-height: 1.3; margin-bottom: 0.6rem; }
+.buy-box p { font-size: 17px !important; margin-bottom: 1.25rem !important; }
+.buy-box-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.buy-box-btn { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; padding: 12px 24px; background: var(--crimson); color: var(--cream); transition: background 0.2s; }
+.buy-box-btn:hover { background: var(--crimson-deep); }
+.buy-box-btn.alt { background: transparent; color: var(--crimson); border: 1px solid var(--crimson); }
+.buy-box-btn.alt:hover { background: var(--crimson); color: var(--cream); }
+.sources { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(200,134,10,0.15); }
+.sources h2 { margin-top: 0 !important; }
+.sources li { font-size: 15px !important; }
+.sources a { color: var(--crimson); }
 @media (max-width: 900px) {
   nav { padding: 0 1.5rem; }
   .nav-links { display: none; }
@@ -137,11 +156,11 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Why is saffron a good corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "Saffron works as a corporate gift because it is universally recognised as valuable, dietary-flexible (naturally gluten-free, vegan, kosher and halal compatible), cross-cultural, and substantive without being excessive. It is also consumable and useful rather than decorative, which avoids the common corporate gifting problem of items that sit unused. Industry trends in 2026 favour curated, artisanal gifts over branded swag, and saffron fits this brief well."}},
+    {"@type": "Question", "name": "Why is saffron a good corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "Saffron works as a corporate gift because it is universally recognised as valuable, cross-cultural, a single plant ingredient that suits many diets, and substantive without being excessive. It is also consumable and useful rather than decorative, which avoids the common corporate gifting problem of items that sit unused. Industry trends in 2026 favour curated, artisanal gifts over branded swag, and saffron fits this brief well."}},
     {"@type": "Question", "name": "What size saffron tin should I give as a corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "A 4 gram tin (typically $80 to $100 for Category I material) suits most client appreciation gifts and mid-tier corporate recognition. A 1 ounce tin (typically $400 to $600) suits executive recognition, board gifts, and high-value partner appreciation. A 1 gram tin (typically $20 to $35) works as part of a larger gift basket or for smaller acknowledgements. Match the size to the depth of the relationship."}},
-    {"@type": "Question", "name": "What should I look for in a saffron corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "Five things: ISO 3632 Category I certification (the international laboratory quality standard), Super Negin grade (long all-red threads with no yellow style), a batch-specific Certificate of Analysis tied to the lot, a recent harvest year, and presentation-quality packaging. Avoid products that use vague marketing terms like 'premium' without any verification of what is actually inside."}},
+    {"@type": "Question", "name": "What should I look for in a saffron corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "Five things: ISO 3632 Category I lab testing (the international laboratory quality standard), Super Negin grade (long all-red threads with no yellow style), a batch-specific Certificate of Analysis tied to the lot, a recent harvest year, and presentation-quality packaging. Avoid products that use vague marketing terms like 'premium' without any verification of what is actually inside."}},
     {"@type": "Question", "name": "When is saffron the wrong corporate gift?", "acceptedAnswer": {"@type": "Answer", "text": "Three situations: when you know the recipient does not cook and has no household member who does (the gift will go unused), when the recipient's industry restricts food gifts (government contracting, medical sales, some financial services), and when the gift volume is large but the relationships are light (broad acknowledgement lists usually deserve smaller, more inclusive gift categories rather than diluted premium items)."}},
-    {"@type": "Question", "name": "Can I order saffron in bulk for a corporate gift program?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For bulk corporate gift orders, custom card inserts, multi-tier gift programs, and partner-specific quantities, contact the producer directly. Confirm available quantities, lead times, and minimum order requirements before committing to a recipient list. Lead times for personalised gift programs typically run two to four weeks depending on volume and presentation requirements."}}
+    {"@type": "Question", "name": "Can I order saffron in bulk for a corporate gift program?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For bulk corporate gift orders, custom card inserts, and partner-specific quantities, contact the producer directly. Confirm available quantities, lead times, and minimum order requirements before committing to a recipient list. Lead times for personalised gift programs typically run two to four weeks depending on volume and presentation requirements."}}
   ]
 }
 </script>
@@ -190,14 +209,14 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
       <span style="opacity:0.4">›</span>
       <a href="../blog.html" style="color:var(--earth-lt);text-decoration:none;transition:color 0.2s" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--earth-lt)'">Journal</a>
       <span style="opacity:0.4">›</span>
-      <span style="color:var(--earth-mid)">How to Read a Saffron COA</span>
+      <span style="color:var(--earth-mid)">Saffron as a Corporate Gift</span>
     </div>
   </nav>
   <a href="../blog.html" class="article-back">← Back to The Journal</a>
   <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2rem"><a href="what-is-super-negin-saffron.html" class="article-back" style="margin-right:2rem">← Previous Article</a><a href="saffron-risotto.html" class="article-back">Next Article →</a></div>
   <div class="quick-answer" style="background:var(--cream-dk);border-left:3px solid var(--gold);padding:1.25rem 1.5rem;margin-bottom:2rem">
     <div style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:3px;color:var(--crimson);text-transform:uppercase;margin-bottom:0.6rem">Quick answer.</div>
-    <p style="font-size:17px;line-height:1.65;color:var(--earth-mid);font-weight:300;margin:0"><strong>Saffron makes a distinctive corporate gift because it is universally recognised as valuable, culturally respected across most regions, dietary-flexible, and visually striking when presented well.</strong> A 4 gram tin in the range of $80 to $100 suits most client appreciation gifts. A 1 ounce tin in the $400 to $600 range suits executive recognition, board gifts, and high-value partner appreciation. Look for ISO 3632 Category I certification, batch documentation, and a recent harvest year.</p>
+    <p style="font-size:17px;line-height:1.65;color:var(--earth-mid);font-weight:300;margin:0"><strong>Saffron makes a distinctive corporate gift because it is universally recognised as valuable, culturally respected across most regions, dietary-flexible, and visually striking when presented well.</strong> A 4 gram tin in the range of $80 to $100 suits most client appreciation gifts. A 1 ounce tin in the $400 to $600 range suits executive recognition, board gifts, and high-value partner appreciation. Look for ISO 3632 Category I lab results, batch documentation, and a recent harvest year.</p>
   </div>
 
     <p>Corporate gifting has changed substantially over the past several years. The era of branded swag and generic gift baskets has given way to what gifting professionals increasingly describe as quiet luxury: fewer items, more intentional choices, higher quality, and packaging that does not scream a logo. Industry reports on 2026 gifting trends consistently note the shift toward curated, artisanal items that communicate genuine appreciation rather than serving as branded promotional material. The challenge for any company sending corporate gifts at scale is finding items that meet this bar while still being practical to source, ship, and present consistently.</p>
@@ -212,7 +231,7 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 
     <p><strong>It is genuinely useful, not decorative.</strong> One of the most common complaints about luxury corporate gifts is that they sit in a drawer unused. Premium pens, branded notebooks, and decorative items often end up as desk clutter. Saffron is consumable and intended to be used. A recipient who cooks will use it. A recipient who does not cook can still gift it forward or share it. The gift has a useful life beyond the moment of receipt.</p>
 
-    <p><strong>It is dietary-flexible.</strong> Saffron is naturally gluten-free, vegan, kosher-compatible, and halal-compatible. It contains no common allergens and does not conflict with most dietary restrictions. For a corporate gift list that may include dozens or hundreds of recipients with unknown dietary preferences, this matters substantially. Few other premium food gifts can claim the same.</p>
+    <p><strong>It suits many diets.</strong> Pure saffron is a single plant ingredient, the dried stigma of the crocus flower, with nothing added. That makes it easier to give across a large list than most premium food gifts. If a recipient keeps kosher or halal strictly, or manages a food allergy, check what certification or labelling they rely on before sending.</p>
 
     <p><strong>It signals discernment, not extravagance.</strong> A bottle of premium spirits signals one set of values. A box of fine chocolates signals another. Saffron signals something different: an understanding of quality, a willingness to choose something unusual but considered, and an appreciation for tradition and craftsmanship. For executive-tier gifts in particular, this tone tends to land better than more conventional luxury choices.</p>
 
@@ -222,7 +241,7 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 
     <p><strong>For client appreciation gifts and mid-tier recognition, a 4 gram tin is appropriate.</strong> At a typical retail price of $80 to $100 for genuine Category I Super Negin, this sits in the comfortable middle of most corporate gift budgets. It is substantial enough to feel meaningful when unboxed, lasts a typical household six to twelve months of regular cooking, and conveys real appreciation without crossing into territory that could feel awkward to receive. This is the size most companies should default to for general client appreciation, partner recognition, and year-end thank-you gifts.</p>
 
-    <p><strong>For executive recognition, board gifts, and high-value partner appreciation, a 1 ounce tin is appropriate.</strong> At $400 to $600 retail for genuine Category I material, this is the gift you give when the relationship genuinely warrants it: a long-tenured executive, a board chair, a strategic partner whose business represents a significant portion of revenue, a client whose annual spend justifies the gesture. The 1 ounce tin contains 28.35 grams of saffron, enough to last a serious home cook two to three years or to supply a restaurant kitchen for a meaningful period. It is the corporate gifting equivalent of a fine bottle of wine or a leather portfolio: substantial, considered, and clearly chosen rather than reflexively purchased.</p>
+    <p><strong>For executive recognition, board gifts, and high-value partner appreciation, a 1 ounce tin is appropriate.</strong> At $400 to $600 retail for genuine Category I material, this is the gift you give when the relationship genuinely warrants it: a long-tenured executive, a board chair, a strategic partner whose business represents a significant portion of revenue, a client whose annual spend justifies the gesture. The 1 ounce tin holds about 28 grams of saffron, enough to last a serious home cook two to three years or to supply a restaurant kitchen for a meaningful period. It is the corporate gifting equivalent of a fine bottle of wine or a leather portfolio: substantial, considered, and clearly chosen rather than reflexively purchased.</p>
 
     <p><strong>For smaller acknowledgements and employee gifts, a 1 gram tin is appropriate.</strong> In the $20 to $35 range, this works as part of a larger gift basket or as a standalone token gesture for new client onboarding, conference attendees, or employee milestones. It is the gift that fits within most companies' lower per-recipient budget tiers while still being recognisably saffron rather than feeling like a downgraded version of something better.</p>
 
@@ -233,7 +252,7 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
     <p>Five things to verify before committing to a corporate saffron gift, especially for larger orders:</p>
 
     <ul>
-      <li><strong>ISO 3632 Category I certification.</strong> This is the international laboratory standard for saffron quality. Genuine Category I saffron has been tested for crocin (colour), picrocrocin (taste), and safranal (aroma) at minimum thresholds. Marketing terms like "premium" and "Grade A+" without an ISO 3632 reference are not certified anything. A gift-quality producer should be able to cite ISO 3632 Category I specifically. <a href="what-is-iso-3632-saffron-grade.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">More on ISO 3632 here.</a></li>
+      <li><strong>ISO 3632 Category I lab results.</strong> This is the international laboratory standard for saffron quality. Genuine Category I saffron has been tested for crocin (colour), picrocrocin (taste), and safranal (aroma) at minimum thresholds. Marketing terms like "premium" and "Grade A+" without an ISO 3632 reference are not verified anything. A gift-quality producer should be able to cite ISO 3632 Category I specifically. <a href="what-is-iso-3632-saffron-grade.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">More on ISO 3632 here.</a></li>
       <li><strong>Super Negin grade or equivalent.</strong> The Persian-tradition <a href="what-is-super-negin-saffron.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">Super Negin grade</a> describes saffron made of long, all-red stigmas with no yellow style attached. It is the highest commercial grade and what a recipient should see when they open the tin: long, intact, uniformly crimson threads.</li>
       <li><strong>Batch-specific Certificate of Analysis.</strong> The best gift-tier producers can provide a <a href="how-to-read-saffron-certificate-of-analysis.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">Certificate of Analysis</a> tied to the specific lot in the tin. This is unusual in the gift market and represents a meaningful differentiator when present.</li>
       <li><strong>Recent harvest year.</strong> Saffron has a long shelf life when stored properly, but freshness still matters. The autumn harvest happens between late October and mid-November, and a current-harvest tin will perform better than one that is two or three years older. The harvest year should be visible on the package or in the documentation.</li>
@@ -264,7 +283,7 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 
     <p>For companies sending more than five or ten saffron gifts at once, a few practical considerations affect the program's success.</p>
 
-    <p><strong>Confirm shelf life and storage before bulk ordering.</strong> Saffron stores well when kept cool, dry, and dark. Tins should not be stored in offices for extended periods before sending. Order timing should align with sending dates to ensure recipients receive freshly-handled product. <a href="how-to-store-saffron.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">More on saffron storage here.</a></li></p>
+    <p><strong>Confirm shelf life and storage before bulk ordering.</strong> Saffron stores well when kept cool, dry, and dark. Tins should not be stored in offices for extended periods before sending. Order timing should align with sending dates to ensure recipients receive freshly-handled product. <a href="how-to-store-saffron.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">More on saffron storage here.</a></p>
 
     <p><strong>Plan for accurate counts.</strong> Saffron is sold in specific weight tins. Large gift programs often run into mismatches between the desired send count and the producer's tin sizes available. Confirm available quantities, lead times, and minimum order requirements before committing to a recipient list.</p>
 
@@ -276,8 +295,17 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 
     <p>The corporate gift category is moving toward intention, quality, and restraint. Saffron sits comfortably in that direction: visually striking when presented well, broadly recognised as valuable, dietary-flexible, gender and culture neutral, and verifiable in ways that matter to recipients who care about provenance. It works for executive recognition, client appreciation, partner gifts, and end-of-year acknowledgements at company sizes ranging from small to enterprise. The key is to choose carefully, match the size to the occasion, and ensure the saffron itself is genuinely good rather than relying on attractive packaging to disguise mediocre material.</p>
 
-    <p>For Azaad corporate gift inquiries, including bulk orders, custom card inserts, multi-tier gift programs, and partner-specific quantities, contact our team directly at <a href="mailto:sales@azaadsaffron.com" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">sales@azaadsaffron.com</a>. Lead times for personalised programs typically run two to four weeks depending on volume and presentation requirements.</p>
+    <p>For Azaad corporate gift inquiries, including bulk orders, custom card inserts, and partner-specific quantities, see our <a href="../saffron-gifts.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">saffron gift ideas</a> for individual gifts, or contact our team directly at <a href="mailto:sales@azaadsaffron.com" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">sales@azaadsaffron.com</a>. Lead times for personalised programs typically run two to four weeks depending on volume and presentation requirements.</p>
   
+  <div class="buy-box">
+    <div class="buy-box-eyebrow">Azaad Saffron</div>
+    <div class="buy-box-title">A saffron gift that shows exactly what's inside</div>
+    <p>Every tin carries a lot code that links to its lab readings. The 4g tin is $84 with free US shipping, and you can send it straight to the person you're giving it to.</p>
+    <div class="buy-box-actions">
+      <a href="../saffron-gifts.html" class="buy-box-btn">See saffron gift ideas</a>
+      <a href="../saffron.html?size=4g" class="buy-box-btn alt">Shop the 4g tin</a>
+    </div>
+  </div>
   <div style="margin:3rem 0;padding:2rem 2rem;background:var(--crimson-deep);border:1px solid rgba(200,134,10,0.25)">
     <div style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:0.75rem">The Azaad Journal</div>
     <div style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;color:var(--cream);line-height:1.4;margin-bottom:1rem">New articles on saffron quality, sourcing, and cooking. No noise.</div>
@@ -308,7 +336,7 @@ footer { background: var(--ink); color: var(--cream); padding: 2rem 6rem; displa
 
   <div class="article-cta">
     <div class="article-cta-text">"Azaad Saffron offers ISO 3632 Category I Super Negin in three tin sizes suitable for corporate gifting. Every lot is documented to a Certificate of Analysis. Bulk corporate inquiries are welcomed at sales@azaadsaffron.com."</div>
-    <a href="../index.html#shop" class="article-cta-btn">Shop Azaad Saffron</a>
+    <a href="../saffron.html" class="article-cta-btn">Shop Azaad Saffron</a>
   </div>
 </div>
 
