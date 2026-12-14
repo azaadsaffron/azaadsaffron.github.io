@@ -426,11 +426,11 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
       </label>
     </fieldset>
 
-    <a class="buy" id="buy-main" href="https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601">
+    <a class="buy" id="buy-main" href="https://shop.azaadsaffron.com/cart/68462027178300:1">
       <span>Buy now</span><span class="sep" aria-hidden="true"></span><span data-price>$84</span>
     </a>
     <p class="ship-note">Ships from Irvine, CA in 1 to 2 business days. Most orders arrive in 5 to 7.</p>
-    <p class="pay-note">Secure checkout by Stripe. Cards, Apple Pay and Google Pay.</p>
+    <p class="pay-note" id="pay-note">Secure checkout by Shopify, including Shop Pay.</p>
   </div>
 </div>
 
@@ -577,7 +577,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 <section class="final problem">
   <div class="eyebrow">Azaad Saffron</div>
   <h2>Every tin tells you <em>exactly what it holds.</em></h2>
-  <a class="buy" id="buy-final" href="https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601">
+  <a class="buy" id="buy-final" href="https://shop.azaadsaffron.com/cart/68462027178300:1">
     <span>Buy now</span><span class="sep" aria-hidden="true"></span><span data-label>4g · $84</span>
   </a>
   <p class="ship-note">Free US shipping on 4g and 1oz tins.</p>
@@ -601,7 +601,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 <!-- Sticky buy bar, mobile only -->
 <div class="sticky" id="sticky" aria-hidden="true">
   <div class="sticky-info"><b data-label>4g · $84</b><span data-ship>Free shipping</span></div>
-  <a class="buy" id="buy-sticky" href="https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601" tabindex="-1">Buy now</a>
+  <a class="buy" id="buy-sticky" href="https://shop.azaadsaffron.com/cart/68462027178300:1" tabindex="-1">Buy now</a>
 </div>
 
 <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
@@ -613,12 +613,14 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 </div>
 
 <script>
-/* Checkout links. Same links as the homepage. Checkout opens in the same tab,
-   because Instagram's in-app browser often blocks new tabs. */
+/* Checkout links. Same links as the homepage. The 4g checks out on the Shopify store
+   (shop.azaadsaffron.com) so its orders build Shop history; 1g and 1oz use Stripe.
+   To switch the 4g back to Stripe: https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601
+   Checkout opens in the same tab, because Instagram's in-app browser often blocks new tabs. */
 var SIZES = {
-  '1g':  { link: 'https://buy.stripe.com/fZu5kFe688nX9CM3Fx7N600', price: '$28', label: '1g · $28',   ship: '+ $8 shipping', img: 'images/azaad-tin-1g.jpg',  alt: 'Azaad Saffron 1 gram tin of Super Negin saffron threads' },
-  '4g':  { link: 'https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601', price: '$84', label: '4g · $84',   ship: 'Free shipping', img: 'images/azaad-tin-4g.jpg',  alt: 'Azaad Saffron 4 gram tin of Super Negin saffron threads' },
-  '1oz': { link: 'https://buy.stripe.com/14A7sN8LObA9cOYekb7N602', price: '$525', label: '1oz · $525', ship: 'Free shipping', img: 'images/azaad-tin-1oz.jpg', alt: 'Azaad Saffron 1 ounce tin of Super Negin saffron threads' }
+  '1g':  { link: 'https://buy.stripe.com/fZu5kFe688nX9CM3Fx7N600', price: '$28', label: '1g · $28',   ship: '+ $8 shipping', pay: 'Secure checkout by Stripe. Cards, Apple Pay and Google Pay.', img: 'images/azaad-tin-1g.jpg',  alt: 'Azaad Saffron 1 gram tin of Super Negin saffron threads' },
+  '4g':  { link: 'https://shop.azaadsaffron.com/cart/68462027178300:1', price: '$84', label: '4g · $84',   ship: 'Free shipping', pay: 'Secure checkout by Shopify, including Shop Pay.', img: 'images/azaad-tin-4g.jpg',  alt: 'Azaad Saffron 4 gram tin of Super Negin saffron threads' },
+  '1oz': { link: 'https://buy.stripe.com/14A7sN8LObA9cOYekb7N602', price: '$525', label: '1oz · $525', ship: 'Free shipping', pay: 'Secure checkout by Stripe. Cards, Apple Pay and Google Pay.', img: 'images/azaad-tin-1oz.jpg', alt: 'Azaad Saffron 1 ounce tin of Super Negin saffron threads' }
 };
 
 function setSize(key, fromUser) {
@@ -627,6 +629,7 @@ function setSize(key, fromUser) {
   document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = s.price; });
   document.querySelectorAll('[data-label]').forEach(function (el) { el.textContent = s.label; });
   document.querySelectorAll('[data-ship]').forEach(function (el) { el.textContent = s.ship; });
+  var pn = document.getElementById('pay-note'); if (pn) pn.textContent = s.pay;
   var img = document.getElementById('main-img'); img.src = s.img; img.alt = s.alt;
   document.querySelectorAll('.thumbs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.size === key ? 'true' : 'false'); });
   var r = document.querySelector('input[name="size"][value="' + key + '"]'); if (r) r.checked = true;
