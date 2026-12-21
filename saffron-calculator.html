@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron Calculator: How Much Saffron Per Serving | Azaad Saffron</title>
+<meta name="description" content="Free saffron calculator. Pick a dish and number of servings to see how many saffron threads to use, how to bloom them, and the cost per serving.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://azaadsaffron.com/saffron-calculator.html">
+<link rel="icon" type="image/png" href="azaad_avatar.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saffron Calculator: How Much Saffron Per Serving">
+<meta property="og:description" content="Pick a dish and number of servings to see how many saffron threads to use and what it costs per serving.">
+<meta property="og:url" content="https://azaadsaffron.com/saffron-calculator.html">
+<meta property="og:image" content="https://azaadsaffron.com/images/azaad-hero-collection.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Saffron Calculator: How Much Saffron Per Serving",
+  "url": "https://azaadsaffron.com/saffron-calculator.html",
+  "description": "Free saffron calculator. Pick a dish and number of servings to see how many saffron threads to use, how to bloom them, and the cost per serving.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Azaad Saffron",
+    "url": "https://azaadsaffron.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much saffron do I need for paella?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a paella serving four, a typical amount is 30 to 50 threads, bloomed in warm stock for 10 to 15 minutes before it goes into the pan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much saffron do I need for risotto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a risotto serving four, a typical amount is 15 to 20 threads, bloomed in a little warm stock before you add it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much saffron do I need for saffron rice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a rice dish serving four to six, a typical amount is 15 to 20 threads. This calculator uses the four-serving figure, so its estimate leans generous."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many saffron threads are in a gram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no exact number because thread size varies. Published estimates range from about 350 to 500 threads per gram. This calculator uses 350, the low end, so it never overstates how far a tin goes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many dishes does a 4g tin of saffron make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Using our conservative estimate of about 1,400 threads in a 4g tin, it is enough for about 25 paellas for four at the full 50 threads, or more at lighter amounts. Use the calculator for your dish and serving count."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://azaadsaffron.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Saffron Calculator"
+    }
+  ]
+}
+</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --crimson: #7A1515; --crimson-deep: #4A0A0A; --crimson-mid: #9B2020;
+  --gold: #C8860A; --gold-lt: #E8A820; --gold-pale: #F5D98A;
+  --cream: #FAF6EE; --cream-dk: #EDE4D0; --parchment: #D4C4A0;
+  --earth-mid: #5C3A1E; --earth-lt: #8B6040; --ink: #1A0E08;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--cream); color: var(--ink); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+.cinzel { font-family: 'Cinzel', serif; }
+
+/* header */
+.topbar { background: var(--crimson-deep); color: var(--cream); text-align: center; font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; padding: 9px 1rem; }
+.topbar span { color: var(--gold-pale); }
+header { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 2.5rem; border-bottom: 1px solid rgba(200,134,10,0.18); }
+.brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 600; letter-spacing: 6px; color: var(--crimson); text-decoration: none; }
+.header-verify { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--earth-lt); text-decoration: none; border-bottom: 1px solid rgba(139,96,64,0.3); padding-bottom: 2px; }
+.header-verify:hover { color: var(--crimson); border-color: var(--crimson); }
+
+/* hero */
+.hero { max-width: 1160px; margin: 0 auto; padding: 3.5rem 2.5rem 4rem; display: grid; grid-template-columns: 1.05fr 1fr; gap: 4rem; align-items: start; }
+.hero-media { position: sticky; top: 1.5rem; }
+.hero-media .frame { background: var(--cream-dk); overflow: hidden; }
+.hero-media img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: opacity 0.25s; }
+.thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-top: 0.75rem; }
+.thumbs button { border: 1px solid transparent; background: var(--cream-dk); padding: 0; cursor: pointer; overflow: hidden; }
+.thumbs button img { aspect-ratio: 1 / 1; object-fit: cover; }
+.thumbs button[aria-pressed="true"] { border-color: var(--gold); }
+.eyebrow { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+h1 { font-weight: 300; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.08; margin-bottom: 1.1rem; }
+h1 em { color: var(--crimson); font-style: italic; }
+.lede { font-size: 19px; color: var(--earth-mid); font-weight: 300; margin-bottom: 1.6rem; max-width: 33em; }
+.proof-line { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; background: #fff; border: 1px solid rgba(200,134,10,0.25); padding: 0.85rem 1rem; margin-bottom: 1.75rem; font-size: 16px; color: var(--earth-mid); }
+.proof-line strong { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 600; color: var(--crimson); letter-spacing: 0.5px; }
+
+/* size selector */
+.size-label { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--earth-lt); margin-bottom: 0.7rem; }
+.sizes { display: grid; gap: 0.6rem; margin-bottom: 1.4rem; border: 0; }
+.size { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.9rem; padding: 0.95rem 1.1rem; background: #fff; border: 1px solid rgba(92,58,30,0.18); cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s; }
+.size:hover { border-color: rgba(200,134,10,0.6); }
+.size input { position: absolute; opacity: 0; pointer-events: none; }
+.size .dot { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--parchment); display: grid; place-items: center; }
+.size .dot::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--crimson); transform: scale(0); transition: transform 0.15s; }
+.size.is-selected { border-color: var(--crimson); box-shadow: 0 0 0 1px var(--crimson); }
+.size.is-selected .dot { border-color: var(--crimson); }
+.size.is-selected .dot::after { transform: scale(1); }
+.size.is-focused { outline: 2px solid var(--gold); outline-offset: 2px; }
+.size-name { font-family: 'Cinzel', serif; font-size: 13px; font-weight: 600; letter-spacing: 1px; }
+.size-note { display: block; font-size: 14.5px; color: var(--earth-lt); font-style: italic; line-height: 1.35; }
+.size-price { text-align: right; font-family: 'Cinzel', serif; font-size: 16px; font-weight: 600; color: var(--ink); }
+.size-price small { display: block; font-family: 'Cormorant Garamond', serif; font-size: 13px; font-weight: 400; color: var(--earth-lt); letter-spacing: 0; }
+.tag { position: absolute; top: -9px; right: 14px; background: var(--gold); color: var(--ink); font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; padding: 3px 8px; }
+
+.buy { display: flex; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; background: var(--crimson); color: var(--cream); text-decoration: none; font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; padding: 1.15rem 1.5rem; transition: background 0.2s; }
+.buy:hover { background: var(--crimson-deep); }
+.buy .sep { width: 1px; height: 14px; background: rgba(250,246,238,0.35); }
+.ship-note { margin-top: 0.85rem; font-size: 15px; color: var(--earth-lt); text-align: center; }
+.pay-note { margin-top: 0.3rem; font-size: 13.5px; color: var(--earth-lt); text-align: center; font-style: italic; opacity: 0.85; }
+
+/* trust strip */
+.strip { background: var(--crimson-deep); color: var(--cream); }
+.strip-inner { max-width: 1160px; margin: 0 auto; padding: 1.4rem 2.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.strip-item { text-align: center; }
+.strip-item b { display: block; font-family: 'Cinzel', serif; font-weight: 500; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-pale); margin-bottom: 0.2rem; }
+.strip-item span { font-size: 15px; color: rgba(250,246,238,0.75); font-style: italic; }
+
+/* sections */
+section { padding: 5.5rem 2.5rem; }
+.wrap { max-width: 1080px; margin: 0 auto; }
+.narrow { max-width: 720px; margin: 0 auto; }
+.center { text-align: center; }
+h2 { font-weight: 300; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; margin-bottom: 1.1rem; }
+h2 em { color: var(--crimson); font-style: italic; }
+.section-lede { font-size: 19px; color: var(--earth-mid); font-weight: 300; max-width: 36em; }
+.center .section-lede { margin: 0 auto; }
+
+.problem { background: var(--cream-dk); }
+
+/* proof */
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 2.75rem 0 2rem; }
+.metric { background: #fff; border: 1px solid rgba(200,134,10,0.22); padding: 1.75rem 1.5rem 1.5rem; text-align: center; }
+.metric-name { font-family: 'Cinzel', serif; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+.metric-sub { font-size: 15px; font-style: italic; color: var(--earth-lt); margin-bottom: 0.9rem; }
+.metric-value { font-family: 'Cinzel', serif; font-size: 40px; font-weight: 500; color: var(--crimson); line-height: 1; margin-bottom: 0.9rem; }
+.bar { height: 6px; background: var(--cream-dk); position: relative; margin: 0 0.5rem 0.6rem; }
+.bar i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, var(--gold), var(--crimson)); }
+.bar s { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
+.metric-min { font-size: 14.5px; color: var(--earth-mid); }
+.lot-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; border: 1px solid rgba(200,134,10,0.3); background: var(--cream); padding: 1.4rem 1.75rem; }
+.lot-card p { font-size: 16.5px; color: var(--earth-mid); }
+.lot-card strong { font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 1px; color: var(--ink); }
+.outline-btn { display: inline-block; font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 0.85rem 1.4rem; text-decoration: none; white-space: nowrap; transition: background 0.2s, color 0.2s; }
+.outline-btn:hover { background: var(--crimson); color: var(--cream); }
+.fine { font-size: 14px; color: var(--earth-lt); font-style: italic; margin-top: 1rem; }
+
+/* threads + use */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+.split img { width: 100%; }
+.points { list-style: none; margin-top: 1.5rem; }
+.points li { padding: 1rem 0; border-top: 1px solid rgba(200,134,10,0.2); }
+.points li:last-child { border-bottom: 1px solid rgba(200,134,10,0.2); }
+.points b { display: block; font-family: 'Cinzel', serif; font-size: 12.5px; font-weight: 600; letter-spacing: 1.5px; margin-bottom: 0.15rem; }
+.points span { font-size: 17px; color: var(--earth-mid); }
+
+.use { background: var(--cream-dk); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.75rem; counter-reset: s; }
+.step { background: var(--cream); padding: 1.75rem 1.5rem; border-top: 2px solid var(--gold); }
+.step::before { counter-increment: s; content: "0" counter(s); display: block; font-family: 'Cinzel', serif; font-size: 26px; color: var(--parchment); margin-bottom: 0.6rem; }
+.step b { display: block; font-family: 'Cinzel', serif; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin-bottom: 0.35rem; }
+.step span { font-size: 17px; color: var(--earth-mid); }
+
+/* compare */
+.compare { width: 100%; border-collapse: collapse; margin-top: 2.5rem; background: #fff; }
+.compare th, .compare td { padding: 1.05rem 1.1rem; text-align: center; border-bottom: 1px solid rgba(92,58,30,0.12); }
+.compare th { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); font-weight: 500; background: var(--cream); }
+.compare td:first-child, .compare th:first-child { text-align: left; }
+.compare td { font-size: 17px; }
+.compare .hl { background: rgba(200,134,10,0.07); }
+.compare .pick { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--crimson); border-bottom: 1px solid var(--crimson); }
+
+/* gift */
+.gift { background: var(--crimson); color: var(--cream); }
+.gift h2 em { color: var(--gold-pale); }
+.gift .section-lede { color: rgba(250,246,238,0.82); }
+.gift .outline-btn { color: var(--cream); border-color: var(--gold-pale); margin-top: 2rem; }
+.gift .outline-btn:hover { background: var(--gold-pale); color: var(--ink); }
+.gift .fine { color: rgba(250,246,238,0.6); }
+
+/* faq */
+details { border-bottom: 1px solid rgba(200,134,10,0.22); }
+details:first-of-type { border-top: 1px solid rgba(200,134,10,0.22); }
+summary { list-style: none; cursor: pointer; padding: 1.25rem 2rem 1.25rem 0; font-size: 20px; position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 0.25rem; top: 1.1rem; font-family: 'Cinzel', serif; font-size: 20px; color: var(--gold); transition: transform 0.2s; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { padding: 0 0 1.4rem; font-size: 17px; color: var(--earth-mid); max-width: 40em; }
+details a { color: var(--crimson); }
+
+/* final cta */
+.final { text-align: center; padding: 6rem 2.5rem; }
+.final .buy { max-width: 420px; margin: 2.25rem auto 0; }
+
+footer { background: var(--ink); color: rgba(250,246,238,0.55); padding: 2.5rem; text-align: center; font-size: 14px; }
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.75rem; margin-bottom: 1.25rem; }
+footer a { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(200,134,10,0.75); text-decoration: none; }
+footer a:hover { color: var(--gold-lt); }
+footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; font-size: 13px; line-height: 1.6; }
+
+/* sticky bar (mobile) */
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; background: var(--cream); border-top: 1px solid rgba(200,134,10,0.35); box-shadow: 0 -6px 20px rgba(26,14,8,0.08); padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom)); display: none; align-items: center; gap: 0.9rem; transform: translateY(110%); transition: transform 0.25s; }
+.sticky.on { transform: translateY(0); }
+.sticky-info { flex: 1; line-height: 1.25; }
+.sticky-info b { display: block; font-family: 'Cinzel', serif; font-size: 12px; font-weight: 600; letter-spacing: 1px; }
+.sticky-info span { font-size: 14px; color: var(--earth-lt); }
+.sticky .buy { width: auto; padding: 0.95rem 1.4rem; font-size: 10.5px; letter-spacing: 2.5px; }
+
+/* cookie banner (matches site) */
+.cookie-banner { display: none; position: fixed; left: 1.5rem; right: 1.5rem; bottom: 1.5rem; z-index: 300; max-width: 720px; margin: 0 auto; padding: 1.25rem 1.5rem; background: var(--ink); color: var(--cream); border: 1px solid rgba(200,134,10,0.35); box-shadow: 0 8px 32px rgba(0,0,0,0.35); border-radius: 2px; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.cookie-banner.show { display: flex; }
+.cookie-text { flex: 1 1 280px; font-size: 14px; line-height: 1.55; color: rgba(250,246,238,0.85); font-weight: 300; }
+.cookie-text a { color: var(--gold-lt); }
+.cookie-actions { display: flex; gap: 0.75rem; flex-shrink: 0; }
+.cookie-accept, .cookie-decline { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; padding: 10px 18px; border: 1px solid transparent; cursor: pointer; }
+.cookie-accept { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+.cookie-decline { background: transparent; color: rgba(250,246,238,0.7); border-color: rgba(200,134,10,0.4); }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; padding: 1.75rem 1.25rem 3rem; }
+  .hero-media { position: static; }
+  .strip-inner { grid-template-columns: repeat(2, 1fr); padding: 1.25rem; gap: 1.1rem; }
+  .split { grid-template-columns: 1fr; gap: 2.25rem; }
+  .metrics, .steps { grid-template-columns: 1fr; }
+  .sticky { display: flex; }
+}
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  header { padding: 0.9rem 1.25rem; }
+  section { padding: 3.75rem 1.25rem; }
+  .compare th, .compare td { padding: 0.8rem 0.5rem; font-size: 15px; }
+  .compare th { font-size: 8.5px; letter-spacing: 1px; }
+  .lot-card { padding: 1.2rem; }
+  .hero-copy .eyebrow { letter-spacing: 2px; font-size: 9px; }
+  .hero-media img { aspect-ratio: 4 / 3; }
+  .thumbs { grid-template-columns: repeat(3, 64px); gap: 0.5rem; margin-top: 0.5rem; }
+  .hero { gap: 1.4rem; padding-top: 1rem; }
+  .lede { margin-bottom: 1.2rem; }
+  .proof-line { margin-bottom: 1.2rem; }
+  .cookie-banner { left: 0.75rem; right: 0.75rem; bottom: 0.75rem; }
+  .cookie-actions { width: 100%; }
+  .cookie-accept, .cookie-decline { flex: 1; padding: 12px; }
+  footer { padding-bottom: 6rem; }
+}
+
+.season { background: var(--gold-pale); color: var(--ink); text-align: center; font-size: 15px; padding: 0.6rem 1rem; }
+.season b { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--crimson); margin-right: 0.4rem; }
+.crumbs { max-width: 1160px; margin: 0 auto; padding: 1rem 2.5rem 0; font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); }
+.crumbs a { color: var(--earth-lt); text-decoration: none; }
+.hero-actions { display: grid; gap: 0.75rem; }
+.ghost { display: block; text-align: center; font-family: 'Cinzel', serif; font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 1rem 1.5rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.ghost:hover { background: var(--crimson); color: var(--cream); }
+.reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.75rem; }
+.reason { background: var(--cream); padding: 1.75rem 1.5rem; border-top: 2px solid var(--gold); }
+.reason b { display: block; font-family: 'Cinzel', serif; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; margin-bottom: 0.4rem; }
+.reason span { font-size: 17px; color: var(--earth-mid); }
+.sizes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.75rem; }
+.size-card { background: #fff; border: 1px solid rgba(200,134,10,0.25); display: flex; flex-direction: column; }
+.size-card.featured { border-color: var(--crimson); box-shadow: 0 0 0 1px var(--crimson); position: relative; }
+.size-card .tag { top: -9px; }
+.size-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--cream-dk); }
+.size-body { padding: 1.5rem 1.5rem 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+.size-body h3 { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 600; letter-spacing: 1.5px; }
+.size-body .price { font-family: 'Cinzel', serif; font-size: 22px; color: var(--crimson); }
+.size-body .price small { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--earth-lt); letter-spacing: 0; }
+.size-body p { font-size: 17px; color: var(--earth-mid); flex: 1; }
+.size-body .buy, .size-body .ghost { margin-top: 0.5rem; }
+.occasions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: rgba(200,134,10,0.15); margin-top: 2.75rem; }
+.occ { background: var(--cream); padding: 1.6rem 1.4rem; }
+.occ b { display: block; font-family: 'Cinzel', serif; font-size: 12.5px; font-weight: 600; letter-spacing: 1.5px; margin-bottom: 0.35rem; color: var(--crimson); }
+.occ span { font-size: 16.5px; color: var(--earth-mid); }
+.occ a { color: var(--crimson); }
+.send-steps { list-style: none; counter-reset: n; margin-top: 2rem; }
+.send-steps li { counter-increment: n; position: relative; padding: 1rem 0 1rem 3rem; border-top: 1px solid rgba(200,134,10,0.2); font-size: 17px; color: var(--earth-mid); }
+.send-steps li:last-child { border-bottom: 1px solid rgba(200,134,10,0.2); }
+.send-steps li::before { content: "0" counter(n); position: absolute; left: 0; top: 0.95rem; font-family: 'Cinzel', serif; font-size: 20px; color: var(--gold); }
+.send-steps b { color: var(--ink); font-weight: 500; }
+@media (max-width: 900px) {
+  .reasons, .occasions { grid-template-columns: 1fr; }
+  .sizes-grid { grid-template-columns: 1fr; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .crumbs { padding: 0.9rem 1.25rem 0; }
+}
+
+/* calculator */
+.calc-wrap { max-width: 1080px; margin: 0 auto; padding: 3rem 2.5rem 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.calc-form, .calc-out { background: #fff; border: 1px solid rgba(200,134,10,0.25); padding: 2rem; }
+.calc-form label, .calc-form legend { display: block; font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--earth-lt); margin-bottom: 0.6rem; }
+.calc-form .field { margin-bottom: 1.6rem; border: 0; }
+.calc-form select, .calc-form input[type=number] { width: 100%; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 19px; color: var(--ink); background: var(--cream); border: 1px solid rgba(92,58,30,0.25); padding: 0.65rem 0.8rem; border-radius: 0; }
+.calc-form select:focus, .calc-form input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label { margin: 0; text-align: center; padding: 0.7rem 0.4rem; border: 1px solid rgba(92,58,30,0.25); background: var(--cream); cursor: pointer; color: var(--earth-mid); letter-spacing: 1.5px; }
+.seg input:checked + label { background: var(--crimson); border-color: var(--crimson); color: var(--cream); }
+.seg input:focus-visible + label { outline: 2px solid var(--gold); outline-offset: 1px; }
+.custom-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.calc-hint { font-size: 15px; font-style: italic; color: var(--earth-lt); margin-top: 0.5rem; line-height: 1.5; }
+.calc-out .big { font-family: 'Cinzel', serif; font-size: clamp(34px, 5vw, 46px); color: var(--crimson); line-height: 1; margin: 0.4rem 0 0.3rem; }
+.calc-out .big small { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--earth-mid); letter-spacing: 0; }
+.calc-out .sub { color: var(--earth-mid); font-size: 17px; margin-bottom: 1.4rem; }
+.out-rows { list-style: none; border-top: 1px solid rgba(200,134,10,0.2); margin-bottom: 1.4rem; }
+.out-rows li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid rgba(200,134,10,0.2); font-size: 17px; color: var(--earth-mid); }
+.out-rows li b { color: var(--ink); font-weight: 500; text-align: right; }
+.bloom { background: var(--cream); border-left: 3px solid var(--gold); padding: 0.9rem 1.1rem; font-size: 16px; color: var(--earth-mid); margin-bottom: 1.4rem; }
+.calc-disclaimer { font-size: 14px; font-style: italic; color: var(--earth-lt); line-height: 1.55; border-top: 1px solid rgba(200,134,10,0.2); padding-top: 1rem; margin-top: 1.2rem; }
+.prose { max-width: 720px; margin: 0 auto; padding: 0 2.5rem 3rem; }
+.prose h2 { font-weight: 300; font-size: clamp(26px, 3vw, 34px); margin: 2rem 0 0.8rem; }
+.prose h2 em { color: var(--crimson); }
+.prose p, .prose li { color: var(--earth-mid); font-size: 18px; margin-bottom: 1rem; }
+.prose ul { margin: 0 0 1rem 1.3rem; }
+.prose a { color: var(--crimson); text-decoration: none; border-bottom: 1px solid rgba(122,21,21,0.3); }
+.amt-table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1.5rem; background: #fff; }
+.amt-table th, .amt-table td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid rgba(200,134,10,0.2); font-size: 17px; color: var(--earth-mid); }
+.amt-table th { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); font-weight: 400; }
+@media (max-width: 860px) { .calc-wrap { grid-template-columns: 1fr; padding: 2rem 1.25rem 3rem; gap: 1.5rem; } .calc-form, .calc-out { padding: 1.4rem; } .prose { padding: 0 1.25rem 2rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="brand" aria-label="Azaad Saffron home">AZAAD</a>
+  <a href="saffron.html" class="header-verify">Shop all sizes</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> &rsaquo; Saffron Calculator</nav>
+
+<main>
+<div class="center" style="max-width:760px;margin:0 auto;padding:3rem 2rem 0">
+  <div class="eyebrow">Free kitchen tool</div>
+  <h1>Saffron <em>calculator.</em></h1>
+  <p class="lede" style="margin-left:auto;margin-right:auto">Pick a dish and how many people you're cooking for. See how many threads to use, how to bloom them, and what it costs per serving.</p>
+</div>
+
+<div class="calc-wrap">
+  <form class="calc-form" id="calc" onsubmit="return false" aria-label="Saffron calculator">
+    <div class="field">
+      <label for="dish">Dish</label>
+      <select id="dish">
+        <option value="paella">Paella</option>
+        <option value="rice">Saffron rice (Persian rice, tahdig, pilaf)</option>
+        <option value="risotto">Risotto</option>
+        <option value="custom">My own recipe</option>
+      </select>
+      <p class="calc-hint" id="dish-hint"></p>
+    </div>
+    <div class="field" id="custom-fields" hidden>
+      <div class="custom-row">
+        <div><label for="c-threads">Threads in recipe</label><input type="number" id="c-threads" min="1" max="2000" step="1" value="20" inputmode="numeric"></div>
+        <div><label for="c-serves">Recipe serves</label><input type="number" id="c-serves" min="1" max="500" step="1" value="4" inputmode="numeric"></div>
+      </div>
+      <p class="calc-hint">Enter the thread count and servings your recipe calls for, and we'll scale it.</p>
+    </div>
+    <div class="field">
+      <label for="servings">Servings you're making</label>
+      <input type="number" id="servings" min="1" max="500" step="1" value="4" inputmode="numeric">
+    </div>
+    <fieldset class="field" id="strength-field">
+      <legend>Saffron flavor</legend>
+      <div class="seg">
+        <input type="radio" name="strength" id="s-light" value="light"><label for="s-light">Light</label>
+        <input type="radio" name="strength" id="s-std" value="standard" checked><label for="s-std">Standard</label>
+        <input type="radio" name="strength" id="s-bold" value="bold"><label for="s-bold">Bold</label>
+      </div>
+    </fieldset>
+  </form>
+
+  <div class="calc-out" aria-live="polite">
+    <div class="eyebrow" style="margin-bottom:0.3rem">You'll need about</div>
+    <div class="big" id="o-threads">0 <small>threads</small></div>
+    <div class="sub" id="o-sub"></div>
+    <ul class="out-rows">
+      <li><span>Weight</span><b id="o-grams"></b></li>
+      <li><span>Saffron cost for this dish</span><b id="o-cost"></b></li>
+      <li><span>Cost per serving</span><b id="o-cps"></b></li>
+      <li><span>One 4g tin makes</span><b id="o-tin"></b></li>
+    </ul>
+    <div class="bloom"><b>Bloom first.</b> Steep the threads in a few tablespoons of warm water, stock or milk, about 150 to 165°F (65 to 75°C), for 10 to 15 minutes, then add the liquid and threads to the dish. <a href="blog/how-to-bloom-saffron.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">How to bloom saffron</a></div>
+    <a class="buy" id="buy-4g" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84"><span>Buy the 4g tin</span><span class="sep" aria-hidden="true"></span><span>$84</span></a>
+    <p class="ship-note">Free US shipping. Grade I Afghan Super Negin, lab tested to ISO 3632 Category I.</p>
+    <p class="calc-disclaimer" id="disclaimer"><b style="font-style:normal">Please note:</b> These are estimates, not exact measurements. They assume about 350 threads per gram, which is at the low end of published estimates. Saffron is a natural product, so thread size and count vary from tin to tin. Amounts per dish are typical starting points for cooking, so adjust to taste. Costs use the $84 price of the 4g tin. This calculator is for cooking only and is not health or dietary guidance.</p>
+  </div>
+</div>
+
+<div class="prose">
+  <h2>Typical saffron <em>amounts</em></h2>
+  <table class="amt-table">
+    <thead><tr><th>Dish</th><th>Typical amount</th><th>Serves</th></tr></thead>
+    <tbody>
+      <tr><td><a href="blog/saffron-in-paella.html">Paella</a></td><td>30 to 50 threads</td><td>4</td></tr>
+      <tr><td><a href="blog/saffron-rice-recipe.html">Saffron rice</a></td><td>15 to 20 threads</td><td>4 to 6</td></tr>
+      <tr><td><a href="blog/saffron-risotto.html">Risotto</a></td><td>15 to 20 threads</td><td>4</td></tr>
+    </tbody>
+  </table>
+  <p>Light uses the low end of each range, bold uses the high end, and standard sits in the middle. For saffron rice, the calculator uses the four-serving figure, so its estimate leans generous.</p>
+
+  <h2>How we keep the numbers <em>conservative</em></h2>
+  <ul>
+    <li><b>Threads per gram:</b> published estimates run from about 350 to 500 threads per gram. We use 350, so the calculator never overstates how far a tin goes.</li>
+    <li><b>Thread counts round up</b> to the next whole thread, and costs round up to the next cent.</li>
+    <li><b>Dishes per tin round down,</b> to the nearest 5 once the count passes 20.</li>
+  </ul>
+  <p>Why count threads instead of grams? A paella for four uses about a tenth of a gram, which most kitchen scales can't measure. Counting threads is easier and more accurate at home. Thread count is a guide to amount, not quality. To judge quality, look for a lab result for the lot you buy, like the one on our <a href="verify.html">verify page</a>.</p>
+</div>
+
+<section class="use">
+  <div class="narrow">
+    <div class="center" style="margin-bottom:2.25rem">
+      <div class="eyebrow">Questions</div>
+      <h2>Saffron <em>amounts</em></h2>
+    </div>
+    <details><summary>How much saffron do I need for paella?</summary><p>For a paella serving four, a typical amount is 30 to 50 threads, bloomed in warm stock for 10 to 15 minutes before it goes into the pan.</p></details>
+    <details><summary>How much saffron do I need for risotto?</summary><p>For a risotto serving four, a typical amount is 15 to 20 threads, bloomed in a little warm stock before you add it.</p></details>
+    <details><summary>How much saffron do I need for saffron rice?</summary><p>For a rice dish serving four to six, a typical amount is 15 to 20 threads. This calculator uses the four-serving figure, so its estimate leans generous.</p></details>
+    <details><summary>How many saffron threads are in a gram?</summary><p>There is no exact number because thread size varies. Published estimates range from about 350 to 500 threads per gram. This calculator uses 350, the low end, so it never overstates how far a tin goes.</p></details>
+    <details><summary>How many dishes does a 4g tin of saffron make?</summary><p>Using our conservative estimate of about 1,400 threads in a 4g tin, it is enough for about 25 paellas for four at the full 50 threads, or more at lighter amounts. Use the calculator for your dish and serving count.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="eyebrow">Azaad Saffron</div>
+  <h2>Grade I saffron, <em>lab tested by lot.</em></h2>
+  <a class="buy" id="buy-final" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84"><span>Buy the 4g tin</span><span class="sep" aria-hidden="true"></span><span>$84</span></a>
+  <p class="ship-note">Free US shipping. Ships in 1 to 2 business days.</p>
+</section>
+</main>
+
+<footer>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="saffron.html">Shop</a>
+    <a href="bulk-saffron.html">Bulk</a>
+    <a href="verify.html">Verify a batch</a>
+    <a href="blog.html">Journal</a>
+    <a href="shipping.html">Shipping</a>
+    <a href="returns.html">Returns</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <p class="disclaimer">Azaad Saffron is a food ingredient. Nothing on this page is intended to diagnose, treat, cure or prevent any disease. See our <a href="terms.html#health-disclaimer" style="font-size:inherit;letter-spacing:0;text-transform:none">health disclaimer</a>.</p>
+  <p>© 2026 Azaad Saffron · Irvine, California · <a href="mailto:sales@azaadsaffron.com" style="font-size:inherit;letter-spacing:0;text-transform:none">sales@azaadsaffron.com</a></p>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="sticky-info"><b>4g tin · $84</b><span>Free US shipping</span></div>
+  <a class="buy" id="buy-sticky" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84" tabindex="-1">Buy the 4g tin</a>
+</div>
+
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+  <p class="cookie-text">We use cookies for analytics and advertising measurement (Google Analytics, Microsoft Clarity, Google Ads, Meta). By clicking Accept, you consent to our use of cookies as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="cookie-decline" onclick="cookieDecline()">Decline</button>
+    <button class="cookie-accept" onclick="cookieAccept()">Accept</button>
+  </div>
+</div>
+
+<script>
+/* Checkout clicks: same tab, because Instagram's in-app browser often blocks new tabs.
+   4g checks out on Shopify; 1oz on Stripe. */
+document.querySelectorAll('a.buy, a.ghost[data-item]').forEach(function (el) {
+  if (!el.dataset.item && el.id === 'buy-4g') { el.dataset.item = 'AZ-4G'; el.dataset.value = '84'; }
+  if (!el.dataset.item) return;
+  el.addEventListener('click', function () {
+    if (window.gtag) gtag('event', 'begin_checkout', { currency: 'USD', value: parseFloat(el.dataset.value), items: [{ item_id: el.dataset.item, item_name: el.dataset.item }] });
+    if (window.fbq) fbq('track', 'InitiateCheckout');
+  });
+});
+
+/* Sticky bar on mobile once the main button scrolls away */
+(function () {
+  var sticky = document.getElementById('sticky'), main = document.getElementById('buy-4g'), final = document.getElementById('buy-final');
+  var mainVisible = true, finalVisible = false;
+  function update() {
+    var bannerOpen = document.getElementById('cookie-banner').classList.contains('show');
+    var on = !mainVisible && !finalVisible && !bannerOpen;
+    sticky.classList.toggle('on', on);
+    sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
+    document.getElementById('buy-sticky').tabIndex = on ? 0 : -1;
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { mainVisible = e[0].isIntersecting; update(); }).observe(main);
+    new IntersectionObserver(function (e) { finalVisible = e[0].isIntersecting; update(); }).observe(final);
+  }
+  window.azaadStickyUpdate = update;
+})();
+
+/* Consent and analytics, same behavior and key as the rest of the site */
+/* localStorage throws in some private-browsing modes; never let that stop the page. */
+var store = {
+  get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+  set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+};
+document.addEventListener('DOMContentLoaded', function () {
+  var consent = store.get('azaad_cookie_consent');
+  if (consent === 'accepted') { loadAnalytics(); }
+  else if (consent === null) { document.getElementById('cookie-banner').classList.add('show'); window.azaadStickyUpdate && azaadStickyUpdate(); }
+});
+function cookieAccept() { store.set('azaad_cookie_consent', 'accepted'); document.getElementById('cookie-banner').classList.remove('show'); loadAnalytics(); window.azaadStickyUpdate && azaadStickyUpdate(); }
+function cookieDecline() { store.set('azaad_cookie_consent', 'declined'); document.getElementById('cookie-banner').classList.remove('show'); window.azaadStickyUpdate && azaadStickyUpdate(); }
+
+function loadAnalytics() {
+  var s = document.createElement('script'); s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5ZG1FKLKNM';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-5ZG1FKLKNM');
+  /* GOOGLE ADS: replace AW-XXXXXXXXXX with your conversion ID, then remove the two slashes. */
+  // gtag('config', 'AW-XXXXXXXXXX');
+
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', 'w3h7vq743q');
+
+  // META PIXEL: replace YOUR_PIXEL_ID, then delete the comment markers on the lines just above and below this block.
+  /*
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_PIXEL_ID'); fbq('track', 'PageView'); fbq('track', 'ViewContent');
+  */
+}
+</script>
+<script>
+/* Saffron calculator. Conservative by design: 350 threads per gram (low end of published
+   estimates), thread counts round up, costs round up, dishes per tin round down. */
+(function () {
+  var THREADS_PER_GRAM = 350, TIN_GRAMS = 4, TIN_PRICE = 84;
+  var TIN_THREADS = THREADS_PER_GRAM * TIN_GRAMS;
+  var DISHES = {
+    paella:  { low: 30, high: 50, per: 4, hint: 'Typical: 30 to 50 threads for 4 servings.' },
+    rice:    { low: 15, high: 20, per: 4, hint: 'Typical: 15 to 20 threads for 4 to 6 servings. We use 4 to stay generous.' },
+    risotto: { low: 15, high: 20, per: 4, hint: 'Typical: 15 to 20 threads for 4 servings.' }
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id, min, max, d) { var v = parseInt($(id).value, 10); if (isNaN(v)) return d; return Math.min(max, Math.max(min, v)); }
+  function money(x) { return '$' + (Math.ceil(x * 100 - 1e-9) / 100).toFixed(2); }
+  function strength() { var r = document.querySelector('input[name=strength]:checked'); return r ? r.value : 'standard'; }
+  function calc() {
+    var dish = $('dish').value, custom = dish === 'custom';
+    $('custom-fields').hidden = !custom;
+    $('strength-field').hidden = custom;
+    $('dish-hint').textContent = custom ? '' : DISHES[dish].hint;
+    var servings = num('servings', 1, 500, 4), recipeThreads, per;
+    if (custom) { recipeThreads = num('c-threads', 1, 2000, 20); per = num('c-serves', 1, 500, 4); }
+    else {
+      var d = DISHES[dish], s = strength();
+      recipeThreads = s === 'light' ? d.low : s === 'bold' ? d.high : (d.low + d.high) / 2;
+      per = d.per;
+    }
+    var perServing = recipeThreads / per;
+    var threads = Math.ceil(perServing * servings - 1e-9);
+    var grams = threads / THREADS_PER_GRAM;
+    $('o-threads').innerHTML = threads.toLocaleString('en-US') + ' <small>threads</small>';
+    $('o-sub').textContent = 'for ' + servings + (servings === 1 ? ' serving' : ' servings');
+    $('o-grams').textContent = 'about ' + (grams < 1 ? grams.toFixed(2) : grams.toFixed(1)) + ' g';
+    $('o-cost').textContent = 'about ' + money(threads / TIN_THREADS * TIN_PRICE);
+    $('o-cps').textContent = 'about ' + money(perServing / TIN_THREADS * TIN_PRICE);
+    var t;
+    if (threads > TIN_THREADS) {
+      t = 'less than one batch. You need about ' + Math.ceil(threads / TIN_THREADS) + ' tins';
+    } else {
+      var n = Math.floor(TIN_THREADS / threads);
+      if (n > 20) n = Math.floor(n / 5) * 5;
+      t = 'about ' + n.toLocaleString('en-US') + (n === 1 ? ' batch' : ' batches') + ' of this size';
+    }
+    $('o-tin').textContent = t;
+  }
+  ['dish', 'servings', 'c-threads', 'c-serves'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+  document.querySelectorAll('input[name=strength]').forEach(function (r) { r.addEventListener('change', calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
