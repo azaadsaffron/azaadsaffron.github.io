@@ -617,11 +617,12 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 
 <script>
 /* Checkout links. Same links as the homepage. The 4g checks out on the Shopify store
-   (shop.azaadsaffron.com) so its orders build Shop history; 1g and 1oz use Stripe.
+   (shop.azaadsaffron.com) so its orders build Shop history, and so does the 1g; the 1oz uses Stripe.
    To switch the 4g back to Stripe: https://buy.stripe.com/3cI28tgegbA9g1a4JB7N601
+   To switch the 1g back to Stripe: https://buy.stripe.com/fZu5kFe688nX9CM3Fx7N600
    Checkout opens in the same tab, because Instagram's in-app browser often blocks new tabs. */
 var SIZES = {
-  '1g':  { link: 'https://buy.stripe.com/fZu5kFe688nX9CM3Fx7N600', price: '$28', label: '1g · $28',   ship: '+ $8 shipping', pay: 'Secure checkout by Stripe. Cards, Apple Pay and Google Pay.', img: 'images/azaad-tin-1g.jpg',  alt: 'Azaad Saffron 1 gram tin of Super Negin saffron threads' },
+  '1g':  { link: 'https://shop.azaadsaffron.com/cart/68681136177468:1', price: '$28', label: '1g · $28',   ship: '+ $8 shipping', pay: 'Secure checkout by Shopify, including Shop Pay.', img: 'images/azaad-tin-1g.jpg',  alt: 'Azaad Saffron 1 gram tin of Super Negin saffron threads' },
   '4g':  { link: 'https://shop.azaadsaffron.com/cart/68462027178300:1', price: '$84', label: '4g · $84',   ship: 'Free shipping', pay: 'Secure checkout by Shopify, including Shop Pay.', img: 'images/azaad-tin-4g.jpg',  alt: 'Azaad Saffron 4 gram tin of Super Negin saffron threads' },
   '1oz': { link: 'https://buy.stripe.com/14A7sN8LObA9cOYekb7N602', price: '$525', label: '1oz · $525', ship: 'Free shipping', pay: 'Secure checkout by Stripe. Cards, Apple Pay and Google Pay.', img: 'images/azaad-tin-1oz.jpg', alt: 'Azaad Saffron 1 ounce tin of Super Negin saffron threads' }
 };
