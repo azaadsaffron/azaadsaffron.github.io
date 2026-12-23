@@ -188,6 +188,10 @@ h1 em { color: var(--crimson); font-style: italic; }
 .buy:hover { background: var(--crimson-deep); }
 .buy .sep { width: 1px; height: 14px; background: rgba(250,246,238,0.35); }
 .ship-note { margin-top: 0.85rem; font-size: 15px; color: var(--earth-lt); text-align: center; }
+.alt-size-line { margin-top: 0.6rem; font-size: 16px; color: var(--earth-lt); text-align: center; }
+.alt-size { color: var(--crimson); text-decoration: none; border-bottom: 1px solid rgba(122,21,21,0.35); }
+.alt-size:hover { border-bottom-color: var(--crimson); }
+
 .pay-note { margin-top: 0.3rem; font-size: 13.5px; color: var(--earth-lt); text-align: center; font-style: italic; opacity: 0.85; }
 
 /* trust strip */
@@ -394,6 +398,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
       <a class="ghost" href="#sizes">Compare gift sizes</a>
     </div>
     <p class="ship-note">Free US shipping. Enter the recipient's address at checkout to send it straight to them.</p>
+    <p class="alt-size-line"><a class="alt-size" href="https://shop.azaadsaffron.com/cart/68681136177468:1" data-item="AZ-1G" data-value="28">Or give the 1g tin · $28</a> + $8 shipping</p>
   </div>
 </div>
 
@@ -506,6 +511,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
   <h2>Give saffron that <em>proves itself.</em></h2>
   <a class="buy" id="buy-final" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84"><span>Give the 4g tin</span><span class="sep" aria-hidden="true"></span><span>$84</span></a>
   <p class="ship-note">Free US shipping. Ships in 1 to 2 business days.</p>
+    <p class="alt-size-line"><a class="alt-size" href="https://shop.azaadsaffron.com/cart/68681136177468:1" data-item="AZ-1G" data-value="28">Or give the 1g tin · $28</a> + $8 shipping</p>
 </section>
 </main>
 
@@ -540,8 +546,8 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 
 <script>
 /* Checkout clicks: same tab, because Instagram's in-app browser often blocks new tabs.
-   4g checks out on Shopify; 1oz on Stripe. */
-document.querySelectorAll('a.buy, a.ghost[data-item]').forEach(function (el) {
+   4g and 1g check out on Shopify; 1oz on Stripe. */
+document.querySelectorAll('a.buy, a.ghost[data-item], a.alt-size').forEach(function (el) {
   if (!el.dataset.item && el.id === 'buy-4g') { el.dataset.item = 'AZ-4G'; el.dataset.value = '84'; }
   if (!el.dataset.item) return;
   el.addEventListener('click', function () {

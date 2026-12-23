@@ -158,6 +158,10 @@ h1 em { color: var(--crimson); font-style: italic; }
 .buy:hover { background: var(--crimson-deep); }
 .buy .sep { width: 1px; height: 14px; background: rgba(250,246,238,0.35); }
 .ship-note { margin-top: 0.85rem; font-size: 15px; color: var(--earth-lt); text-align: center; }
+.alt-size-line { margin-top: 0.6rem; font-size: 16px; color: var(--earth-lt); text-align: center; }
+.alt-size { color: var(--crimson); text-decoration: none; border-bottom: 1px solid rgba(122,21,21,0.35); }
+.alt-size:hover { border-bottom-color: var(--crimson); }
+
 .pay-note { margin-top: 0.3rem; font-size: 13.5px; color: var(--earth-lt); text-align: center; font-style: italic; opacity: 0.85; }
 
 /* trust strip */
@@ -428,6 +432,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
     <div class="bloom"><b>Bloom first.</b> Steep the threads in a few tablespoons of warm water, stock or milk, about 150 to 165°F (65 to 75°C), for 10 to 15 minutes, then add the liquid and threads to the dish. <a href="blog/how-to-bloom-saffron.html" style="color:var(--crimson);text-decoration:none;border-bottom:1px solid rgba(122,21,21,0.3)">How to bloom saffron</a></div>
     <a class="buy" id="buy-4g" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84"><span>Buy the 4g tin</span><span class="sep" aria-hidden="true"></span><span>$84</span></a>
     <p class="ship-note">Free US shipping. Grade I Afghan Super Negin, lab tested to ISO 3632 Category I.</p>
+    <p class="alt-size-line"><a class="alt-size" href="https://shop.azaadsaffron.com/cart/68681136177468:1" data-item="AZ-1G" data-value="28">Or try the 1g tin · $28</a> + $8 shipping</p>
     <p class="calc-disclaimer" id="disclaimer"><b style="font-style:normal">Please note:</b> These are estimates, not exact measurements. They assume about 350 threads per gram, which is at the low end of published estimates. Saffron is a natural product, so thread size and count vary from tin to tin. Amounts per dish are typical starting points for cooking, so adjust to taste. Costs use the $84 price of the 4g tin. This calculator is for cooking only and is not health or dietary guidance.</p>
   </div>
 </div>
@@ -472,6 +477,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
   <h2>Grade I saffron, <em>lab tested by lot.</em></h2>
   <a class="buy" id="buy-final" href="https://shop.azaadsaffron.com/cart/68462027178300:1" data-item="AZ-4G" data-value="84"><span>Buy the 4g tin</span><span class="sep" aria-hidden="true"></span><span>$84</span></a>
   <p class="ship-note">Free US shipping. Ships in 1 to 2 business days.</p>
+    <p class="alt-size-line"><a class="alt-size" href="https://shop.azaadsaffron.com/cart/68681136177468:1" data-item="AZ-1G" data-value="28">Or try the 1g tin · $28</a> + $8 shipping</p>
 </section>
 </main>
 
@@ -506,8 +512,8 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 
 <script>
 /* Checkout clicks: same tab, because Instagram's in-app browser often blocks new tabs.
-   4g checks out on Shopify; 1oz on Stripe. */
-document.querySelectorAll('a.buy, a.ghost[data-item]').forEach(function (el) {
+   4g and 1g check out on Shopify; 1oz on Stripe. */
+document.querySelectorAll('a.buy, a.ghost[data-item], a.alt-size').forEach(function (el) {
   if (!el.dataset.item && el.id === 'buy-4g') { el.dataset.item = 'AZ-4G'; el.dataset.value = '84'; }
   if (!el.dataset.item) return;
   el.addEventListener('click', function () {
