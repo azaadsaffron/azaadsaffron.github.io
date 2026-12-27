@@ -31,7 +31,7 @@
 
   <url>
     <loc>https://azaadsaffron.com/blog.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -143,7 +143,7 @@
 
   <url>
     <loc>https://azaadsaffron.com/blog/saffron-substitute.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -285,5 +285,12 @@
   <url>
     <loc>https://azaadsaffron.com/saffron-calculator.html</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+
+  <url>
+    <loc>https://azaadsaffron.com/blog/saffron-vs-turmeric.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
