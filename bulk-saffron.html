@@ -122,7 +122,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   --crimson: #7A1515; --crimson-deep: #4A0A0A; --crimson-mid: #9B2020;
-  --gold: #C8860A; --gold-lt: #E8A820; --gold-pale: #F5D98A;
+  --gold: #C8860A; --gold-ink: #855500; --gold-lt: #E8A820; --gold-pale: #F5D98A;
   --cream: #FAF6EE; --cream-dk: #EDE4D0; --parchment: #D4C4A0;
   --earth-mid: #5C3A1E; --earth-lt: #8B6040; --ink: #1A0E08;
 }
@@ -133,11 +133,11 @@ a { color: inherit; }
 .cinzel { font-family: 'Cinzel', serif; }
 
 /* header */
-.topbar { background: var(--crimson-deep); color: var(--cream); text-align: center; font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; padding: 9px 1rem; }
+.topbar { background: var(--crimson-deep); color: var(--cream); text-align: center; font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; padding: 9px 1rem; }
 .topbar span { color: var(--gold-pale); }
 header { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 2.5rem; border-bottom: 1px solid rgba(200,134,10,0.18); }
 .brand { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 600; letter-spacing: 6px; color: var(--crimson); text-decoration: none; }
-.header-verify { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--earth-lt); text-decoration: none; border-bottom: 1px solid rgba(139,96,64,0.3); padding-bottom: 2px; }
+.header-verify { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--earth-lt); text-decoration: none; border-bottom: 1px solid rgba(139,96,64,0.3); padding-bottom: 2px; }
 .header-verify:hover { color: var(--crimson); border-color: var(--crimson); }
 
 /* hero */
@@ -149,7 +149,7 @@ header { display: flex; align-items: center; justify-content: space-between; pad
 .thumbs button { border: 1px solid transparent; background: var(--cream-dk); padding: 0; cursor: pointer; overflow: hidden; }
 .thumbs button img { aspect-ratio: 1 / 1; object-fit: cover; }
 .thumbs button[aria-pressed="true"] { border-color: var(--gold); }
-.eyebrow { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+.eyebrow { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color:var(--gold-ink); margin-bottom: 1rem; }
 h1 { font-weight: 300; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.08; margin-bottom: 1.1rem; }
 h1 em { color: var(--crimson); font-style: italic; }
 .lede { font-size: 19px; color: var(--earth-mid); font-weight: 300; margin-bottom: 1.6rem; max-width: 33em; }
@@ -157,7 +157,7 @@ h1 em { color: var(--crimson); font-style: italic; }
 .proof-line strong { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 600; color: var(--crimson); letter-spacing: 0.5px; }
 
 /* size selector */
-.size-label { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--earth-lt); margin-bottom: 0.7rem; }
+.size-label { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--earth-lt); margin-bottom: 0.7rem; }
 .sizes { display: grid; gap: 0.6rem; margin-bottom: 1.4rem; border: 0; }
 .size { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.9rem; padding: 0.95rem 1.1rem; background: #fff; border: 1px solid rgba(92,58,30,0.18); cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s; }
 .size:hover { border-color: rgba(200,134,10,0.6); }
@@ -172,7 +172,7 @@ h1 em { color: var(--crimson); font-style: italic; }
 .size-note { display: block; font-size: 14.5px; color: var(--earth-lt); font-style: italic; line-height: 1.35; }
 .size-price { text-align: right; font-family: 'Cinzel', serif; font-size: 16px; font-weight: 600; color: var(--ink); }
 .size-price small { display: block; font-family: 'Cormorant Garamond', serif; font-size: 13px; font-weight: 400; color: var(--earth-lt); letter-spacing: 0; }
-.tag { position: absolute; top: -9px; right: 14px; background: var(--gold); color: var(--ink); font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; padding: 3px 8px; }
+.tag { position: absolute; top: -9px; right: 14px; background: var(--gold); color: var(--ink); font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 8px; }
 
 .buy { display: flex; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; background: var(--crimson); color: var(--cream); text-decoration: none; font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; padding: 1.15rem 1.5rem; transition: background 0.2s; }
 .buy:hover { background: var(--crimson-deep); }
@@ -184,7 +184,7 @@ h1 em { color: var(--crimson); font-style: italic; }
 .strip { background: var(--crimson-deep); color: var(--cream); }
 .strip-inner { max-width: 1160px; margin: 0 auto; padding: 1.4rem 2.5rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
 .strip-item { text-align: center; }
-.strip-item b { display: block; font-family: 'Cinzel', serif; font-weight: 500; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-pale); margin-bottom: 0.2rem; }
+.strip-item b { display: block; font-family: 'Cinzel', serif; font-weight: 500; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-pale); margin-bottom: 0.2rem; }
 .strip-item span { font-size: 15px; color: rgba(250,246,238,0.75); font-style: italic; }
 
 /* sections */
@@ -212,7 +212,7 @@ h2 em { color: var(--crimson); font-style: italic; }
 .lot-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; border: 1px solid rgba(200,134,10,0.3); background: var(--cream); padding: 1.4rem 1.75rem; }
 .lot-card p { font-size: 16.5px; color: var(--earth-mid); }
 .lot-card strong { font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 1px; color: var(--ink); }
-.outline-btn { display: inline-block; font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 0.85rem 1.4rem; text-decoration: none; white-space: nowrap; transition: background 0.2s, color 0.2s; }
+.outline-btn { display: inline-block; font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 0.85rem 1.4rem; text-decoration: none; white-space: nowrap; transition: background 0.2s, color 0.2s; }
 .outline-btn:hover { background: var(--crimson); color: var(--cream); }
 .fine { font-size: 14px; color: var(--earth-lt); font-style: italic; margin-top: 1rem; }
 
@@ -235,11 +235,11 @@ h2 em { color: var(--crimson); font-style: italic; }
 /* compare */
 .compare { width: 100%; border-collapse: collapse; margin-top: 2.5rem; background: #fff; }
 .compare th, .compare td { padding: 1.05rem 1.1rem; text-align: center; border-bottom: 1px solid rgba(92,58,30,0.12); }
-.compare th { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); font-weight: 500; background: var(--cream); }
+.compare th { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--earth-lt); font-weight: 500; background: var(--cream); }
 .compare td:first-child, .compare th:first-child { text-align: left; }
 .compare td { font-size: 17px; }
 .compare .hl { background: rgba(200,134,10,0.07); }
-.compare .pick { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--crimson); border-bottom: 1px solid var(--crimson); }
+.compare .pick { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; color: var(--crimson); border-bottom: 1px solid var(--crimson); }
 
 /* gift */
 .gift { background: var(--crimson); color: var(--cream); }
@@ -254,7 +254,7 @@ details { border-bottom: 1px solid rgba(200,134,10,0.22); }
 details:first-of-type { border-top: 1px solid rgba(200,134,10,0.22); }
 summary { list-style: none; cursor: pointer; padding: 1.25rem 2rem 1.25rem 0; font-size: 20px; position: relative; }
 summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; position: absolute; right: 0.25rem; top: 1.1rem; font-family: 'Cinzel', serif; font-size: 20px; color: var(--gold); transition: transform 0.2s; }
+summary::after { content: "+"; position: absolute; right: 0.25rem; top: 1.1rem; font-family: 'Cinzel', serif; font-size: 20px; color:var(--gold-ink); transition: transform 0.2s; }
 details[open] summary::after { transform: rotate(45deg); }
 details p { padding: 0 0 1.4rem; font-size: 17px; color: var(--earth-mid); max-width: 40em; }
 details a { color: var(--crimson); }
@@ -263,9 +263,9 @@ details a { color: var(--crimson); }
 .final { text-align: center; padding: 6rem 2.5rem; }
 .final .buy { max-width: 420px; margin: 2.25rem auto 0; }
 
-footer { background: var(--ink); color: rgba(250,246,238,0.55); padding: 2.5rem; text-align: center; font-size: 14px; }
+footer { background: var(--ink); color: rgba(250,246,238,0.7); padding: 2.5rem; text-align: center; font-size: 14px; }
 footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.75rem; margin-bottom: 1.25rem; }
-footer a { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(200,134,10,0.75); text-decoration: none; }
+footer a { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(200,134,10,0.95); text-decoration: none; }
 footer a:hover { color: var(--gold-lt); }
 footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; font-size: 13px; line-height: 1.6; }
 
@@ -275,7 +275,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 .sticky-info { flex: 1; line-height: 1.25; }
 .sticky-info b { display: block; font-family: 'Cinzel', serif; font-size: 12px; font-weight: 600; letter-spacing: 1px; }
 .sticky-info span { font-size: 14px; color: var(--earth-lt); }
-.sticky .buy { width: auto; padding: 0.95rem 1.4rem; font-size: 10.5px; letter-spacing: 2.5px; }
+.sticky .buy { width: auto; padding: 0.95rem 1.4rem; font-size:12px; letter-spacing: 1.5px; }
 
 /* cookie banner (matches site) */
 .cookie-banner { display: none; position: fixed; left: 1.5rem; right: 1.5rem; bottom: 1.5rem; z-index: 300; max-width: 720px; margin: 0 auto; padding: 1.25rem 1.5rem; background: var(--ink); color: var(--cream); border: 1px solid rgba(200,134,10,0.35); box-shadow: 0 8px 32px rgba(0,0,0,0.35); border-radius: 2px; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
@@ -283,7 +283,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 .cookie-text { flex: 1 1 280px; font-size: 14px; line-height: 1.55; color: rgba(250,246,238,0.85); font-weight: 300; }
 .cookie-text a { color: var(--gold-lt); }
 .cookie-actions { display: flex; gap: 0.75rem; flex-shrink: 0; }
-.cookie-accept, .cookie-decline { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2.5px; text-transform: uppercase; padding: 10px 18px; border: 1px solid transparent; cursor: pointer; }
+.cookie-accept, .cookie-decline { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; padding: 10px 18px; border: 1px solid transparent; cursor: pointer; }
 .cookie-accept { background: var(--gold); color: var(--ink); border-color: var(--gold); }
 .cookie-decline { background: transparent; color: rgba(250,246,238,0.7); border-color: rgba(200,134,10,0.4); }
 
@@ -300,9 +300,9 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
   header { padding: 0.9rem 1.25rem; }
   section { padding: 3.75rem 1.25rem; }
   .compare th, .compare td { padding: 0.8rem 0.5rem; font-size: 15px; }
-  .compare th { font-size: 8.5px; letter-spacing: 1px; }
+  .compare th { font-size:12px; letter-spacing: 1px; }
   .lot-card { padding: 1.2rem; }
-  .hero-copy .eyebrow { letter-spacing: 2px; font-size: 9px; }
+  .hero-copy .eyebrow { letter-spacing: 1.5px; font-size:12px; }
   .hero-media img { aspect-ratio: 4 / 3; }
   .thumbs { grid-template-columns: repeat(3, 64px); gap: 0.5rem; margin-top: 0.5rem; }
   .hero { gap: 1.4rem; padding-top: 1rem; }
@@ -315,11 +315,11 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 }
 
 .season { background: var(--gold-pale); color: var(--ink); text-align: center; font-size: 15px; padding: 0.6rem 1rem; }
-.season b { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--crimson); margin-right: 0.4rem; }
-.crumbs { max-width: 1160px; margin: 0 auto; padding: 1rem 2.5rem 0; font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); }
+.season b { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--crimson); margin-right: 0.4rem; }
+.crumbs { max-width: 1160px; margin: 0 auto; padding: 1rem 2.5rem 0; font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--earth-lt); }
 .crumbs a { color: var(--earth-lt); text-decoration: none; }
 .hero-actions { display: grid; gap: 0.75rem; }
-.ghost { display: block; text-align: center; font-family: 'Cinzel', serif; font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 1rem 1.5rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.ghost { display: block; text-align: center; font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--crimson); border: 1px solid var(--crimson); padding: 1rem 1.5rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
 .ghost:hover { background: var(--crimson); color: var(--cream); }
 .reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.75rem; }
 .reason { background: var(--cream); padding: 1.75rem 1.5rem; border-top: 2px solid var(--gold); }
@@ -344,7 +344,7 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 .send-steps { list-style: none; counter-reset: n; margin-top: 2rem; }
 .send-steps li { counter-increment: n; position: relative; padding: 1rem 0 1rem 3rem; border-top: 1px solid rgba(200,134,10,0.2); font-size: 17px; color: var(--earth-mid); }
 .send-steps li:last-child { border-bottom: 1px solid rgba(200,134,10,0.2); }
-.send-steps li::before { content: "0" counter(n); position: absolute; left: 0; top: 0.95rem; font-family: 'Cinzel', serif; font-size: 20px; color: var(--gold); }
+.send-steps li::before { content: "0" counter(n); position: absolute; left: 0; top: 0.95rem; font-family: 'Cinzel', serif; font-size: 20px; color:var(--gold-ink); }
 .send-steps b { color: var(--ink); font-weight: 500; }
 @media (max-width: 900px) {
   .reasons, .occasions { grid-template-columns: 1fr; }
@@ -354,10 +354,10 @@ footer .disclaimer { max-width: 640px; margin: 0 auto 1rem; font-style: italic; 
 
 .cost-table { width: 100%; border-collapse: collapse; margin-top: 2.25rem; background: #fff; }
 .cost-table th, .cost-table td { padding: 1rem 1.1rem; text-align: left; border-bottom: 1px solid rgba(92,58,30,0.12); }
-.cost-table th { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--earth-lt); font-weight: 500; background: var(--cream); }
+.cost-table th { font-family: 'Cinzel', serif; font-size:12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--earth-lt); font-weight: 500; background: var(--cream); }
 .cost-table td { font-size: 17px; }
 .cost-table td strong { font-family: 'Cinzel', serif; font-size: 15px; color: var(--crimson); font-weight: 600; }
-@media (max-width: 600px) { .cost-table th, .cost-table td { padding: 0.75rem 0.5rem; font-size: 15px; } .cost-table th { font-size: 8.5px; letter-spacing: 1px; } }
+@media (max-width: 600px) { .cost-table th, .cost-table td { padding: 0.75rem 0.5rem; font-size: 15px; } .cost-table th { font-size:12px; letter-spacing: 1px; } }
 </style>
 </head>
 <body>

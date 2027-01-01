@@ -35,7 +35,7 @@
       '.cookie-text{flex:1 1 280px;margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;line-height:1.5;color:rgba(250,246,238,0.9);font-weight:400}' +
       '.cookie-text a{color:#E8A820}' +
       '.cookie-actions{display:flex;gap:0.75rem;flex-shrink:0}' +
-      '.cookie-actions button{font-family:Cinzel,serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:12px 18px;border:1px solid #C8860A;border-radius:0;cursor:pointer}' +
+      '.cookie-actions button{font-family:Cinzel,serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:12px 18px;border:1px solid #C8860A;border-radius:0;cursor:pointer}' +
       '.cookie-accept{background:#C8860A;color:#1A0E08}' +
       '.cookie-decline{background:transparent;color:#FAF6EE}' +
       '@media(max-width:600px){.cookie-banner{left:0.75rem;right:0.75rem;bottom:0.75rem}.cookie-text{flex-basis:100%}.cookie-actions{width:100%}.cookie-actions button{flex:1}}';

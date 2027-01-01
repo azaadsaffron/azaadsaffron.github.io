@@ -25,7 +25,7 @@
 :root {
   --crimson: #7A1515;
   --crimson-deep: #4A0A0A;
-  --gold: #C8860A;
+  --gold: #C8860A; --gold-lt: #E8A820; --gold-ink: #855500;
   --cream: #FAF6EE;
   --cream-dk: #EDE4D0;
   --earth-mid: #5C3A1E;
@@ -58,9 +58,9 @@ nav {
 }
 .nav-back {
   font-family: 'Cinzel', serif;
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: rgba(250,246,238,0.55);
+  font-size:12px;
+  letter-spacing: 1.5px;
+  color: rgba(250,246,238,0.7);
   text-decoration: none;
   text-transform: uppercase;
 }
@@ -96,9 +96,9 @@ h1 em { font-style: italic; color: var(--crimson); }
 }
 .lookup-label {
   font-family: 'Cinzel', serif;
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: var(--gold);
+  font-size:12px;
+  letter-spacing: 1.5px;
+  color:var(--gold-lt);
   text-transform: uppercase;
   display: block;
   margin-bottom: 0.75rem;
@@ -121,15 +121,15 @@ h1 em { font-style: italic; color: var(--crimson); }
   text-transform: uppercase;
   outline: none;
 }
-.lookup-input::placeholder { color: rgba(250,246,238,0.3); }
+.lookup-input::placeholder { color: rgba(250,246,238,0.7); }
 .lookup-btn {
   padding: 0.9rem 1.75rem;
   background: var(--crimson);
   border: none;
   color: var(--cream);
   font-family: 'Cinzel', serif;
-  font-size: 8px;
-  letter-spacing: 2px;
+  font-size:12px;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   cursor: pointer;
   transition: background 0.2s;
@@ -139,7 +139,7 @@ h1 em { font-style: italic; color: var(--crimson); }
 .lookup-hint {
   font-size: 13px;
   font-style: italic;
-  color: rgba(250,246,238,0.4);
+  color: rgba(250,246,238,0.7);
   margin-top: 0.75rem;
   line-height: 1.6;
 }
@@ -162,15 +162,15 @@ h1 em { font-style: italic; color: var(--crimson); }
 }
 .result-batch {
   font-family: 'Cinzel', serif;
-  font-size: 10px;
-  letter-spacing: 3px;
-  color: var(--gold);
+  font-size:12px;
+  letter-spacing: 1.5px;
+  color:var(--gold-lt);
   text-transform: uppercase;
 }
 .result-verified {
   font-family: 'Cinzel', serif;
-  font-size: 8px;
-  letter-spacing: 2px;
+  font-size:12px;
+  letter-spacing: 1.5px;
   color: #4CAF50;
   text-transform: uppercase;
   border: 1px solid #4CAF50;
@@ -198,9 +198,9 @@ h1 em { font-style: italic; color: var(--crimson); }
 }
 .metric-name {
   font-family: 'Cinzel', serif;
-  font-size: 8px;
-  letter-spacing: 2px;
-  color: var(--gold);
+  font-size:12px;
+  letter-spacing: 1.5px;
+  color:var(--gold-ink);
   text-transform: uppercase;
   margin-bottom: 0.5rem;
 }
@@ -213,21 +213,21 @@ h1 em { font-style: italic; color: var(--crimson); }
   margin-bottom: 0.35rem;
 }
 .metric-sub {
-  font-size: 10px;
+  font-size:12px;
   color: var(--earth-lt);
   font-style: italic;
   margin-bottom: 0.6rem;
   letter-spacing: 0.3px;
 }
 .metric-bench {
-  font-size: 11px;
+  font-size:12px;
   color: var(--earth-lt);
   font-style: italic;
   line-height: 1.6;
 }
 .metric-claim {
   display: block;
-  font-size: 10px;
+  font-size:12px;
   color: var(--earth-lt);
   font-style: normal;
   letter-spacing: 1px;
@@ -277,8 +277,8 @@ h1 em { font-style: italic; color: var(--crimson); }
 .how-section { margin-top: 3rem; }
 .how-title {
   font-family: 'Cinzel', serif;
-  font-size: 9px;
-  letter-spacing: 3px;
+  font-size:12px;
+  letter-spacing: 1.5px;
   color: var(--earth-lt);
   text-transform: uppercase;
   margin-bottom: 1.5rem;
@@ -296,7 +296,7 @@ h1 em { font-style: italic; color: var(--crimson); }
 .how-step-num {
   font-family: 'Cinzel', serif;
   font-size: 28px;
-  color: rgba(200,134,10,0.2);
+  color: rgba(133,85,0,0.75);
   line-height: 1;
   margin-bottom: 0.5rem;
 }
@@ -324,16 +324,16 @@ footer {
   flex-wrap: wrap;
   gap: 1rem;
 }
-.footer-copy { font-size: 11px; color: rgba(237,228,208,0.3); font-style: italic; }
+.footer-copy { font-size:12px; color: rgba(237,228,208,0.7); font-style: italic; }
 .footer-home {
   font-family: 'Cinzel', serif;
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: rgba(200,134,10,0.5);
+  font-size:12px;
+  letter-spacing: 1.5px;
+  color: rgba(200,134,10,0.95);
   text-decoration: none;
   text-transform: uppercase;
 }
-.footer-home:hover { color: var(--gold); }
+.footer-home:hover { color:var(--gold-lt); }
 .guide-links { font-size: 16px; line-height: 1.85; color: var(--earth-mid); font-weight: 300; }
 .guide-links a { color: var(--crimson); }
 </style>
