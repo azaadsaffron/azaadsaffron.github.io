@@ -460,7 +460,7 @@ footer {
 </div>
 
 <footer>
-  <div class="footer-copy">© 2026 Azaad Saffron · azaadsaffron.com</div>
+  <div class="footer-copy">© 2027 Azaad Saffron · azaadsaffron.com</div>
   <a href="index.html" class="footer-home">Return to Site</a>
 </footer>
 
@@ -488,7 +488,11 @@ function lookupBatch() {
 
   if (!input) return;
 
-  var batch = BATCHES[input];
+  // Accept the code however it is typed: no dash, spaces, a phone's long dash, "Lot" in front.
+  var plain = input.replace(/[^A-Z0-9]/g, '').replace(/^(LOT|BATCH)/, '');
+  var match = Object.keys(BATCHES).filter(function (code) { return code.replace(/[^A-Z0-9]/g, '') === plain; })[0];
+  var batch = match && BATCHES[match];
+  if (match) input = match;
 
   if (batch) {
     document.getElementById('result-batch-label').textContent = 'Batch ' + input;
